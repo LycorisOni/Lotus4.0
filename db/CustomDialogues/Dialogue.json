@@ -57,7 +57,8 @@
             "EndValue": 299,
             "MaxValue": 300,
             "StartValue": 200,
-            "VariableName": "c15b3f580972ef2e04d65f86"
+            "VariableName": "c15b3f580972ef2e04d65f86",
+            "GroupId": 0
           },
           "type": "MainLogicalGroup"
         }
@@ -177,7 +178,8 @@
             "EndValue": 199,
             "MaxValue": 300,
             "StartValue": 100,
-            "VariableName": "c15b3f580972ef2e04d65f86"
+            "VariableName": "c15b3f580972ef2e04d65f86",
+            "GroupId": 0
           },
           "type": "MainLogicalGroup"
         }
@@ -445,7 +447,8 @@
             "EndValue": 99,
             "MaxValue": 300,
             "StartValue": 0,
-            "VariableName": "c15b3f580972ef2e04d65f86"
+            "VariableName": "c15b3f580972ef2e04d65f86",
+            "GroupId": 0
           },
           "type": "MainLogicalGroup"
         }
@@ -847,7 +850,8 @@
         "531d1331d33a46ed00dedf2d": "Here you go. Both fuel tanks, full and ready.",
         "f1492ef56773970c75f69036": "Perfect, exactly what I needed. Appreciate it."
       }
-    }
+    },
+    "IsStart": false
   },
   {
     "Id": "c561a5f99ed5d54ea7840af6",
@@ -1116,7 +1120,8 @@
             "EndValue": 99,
             "MaxValue": 300,
             "StartValue": 0,
-            "VariableName": "ef8ebed7c1dd5e3595060ed6"
+            "VariableName": "ef8ebed7c1dd5e3595060ed6",
+            "GroupId": 0
           }
         }
       },
@@ -1176,7 +1181,8 @@
             "EndValue": 199,
             "MaxValue": 300,
             "StartValue": 100,
-            "VariableName": "ef8ebed7c1dd5e3595060ed6"
+            "VariableName": "ef8ebed7c1dd5e3595060ed6",
+            "GroupId": 0
           }
         }
       },
@@ -1236,7 +1242,8 @@
             "EndValue": 299,
             "MaxValue": 300,
             "StartValue": 200,
-            "VariableName": "ef8ebed7c1dd5e3595060ed6"
+            "VariableName": "ef8ebed7c1dd5e3595060ed6",
+            "GroupId": 0
           }
         }
       },
@@ -1839,7 +1846,8 @@
         "847816fb1e759350f3ec79ef": "Here's one of the folders.",
         "e837f95bd84723cedd656ede": "Got it, thanks."
       }
-    }
+    },
+    "IsStart": false
   },
   {
     "Id": "8a2b4ac8548a5265955442ac",
@@ -2108,7 +2116,8 @@
             "EndValue": 99,
             "MaxValue": 300,
             "StartValue": 0,
-            "VariableName": "2af35aaafdd38d6dc1ad6d32"
+            "VariableName": "2af35aaafdd38d6dc1ad6d32",
+            "GroupId": 0
           }
         }
       },
@@ -2168,7 +2177,8 @@
             "EndValue": 199,
             "MaxValue": 300,
             "StartValue": 100,
-            "VariableName": "2af35aaafdd38d6dc1ad6d32"
+            "VariableName": "2af35aaafdd38d6dc1ad6d32",
+            "GroupId": 0
           }
         }
       },
@@ -2228,7 +2238,8 @@
             "EndValue": 299,
             "MaxValue": 300,
             "StartValue": 200,
-            "VariableName": "2af35aaafdd38d6dc1ad6d32"
+            "VariableName": "2af35aaafdd38d6dc1ad6d32",
+            "GroupId": 0
           }
         }
       },
@@ -2535,7 +2546,8 @@
         "26c98d4d6c6ea6d8ec887389": "I checked out if the spots were clear, go ahead the stash the Terragroup cargo. I'll try to buy us as much time as possible.",
         "753acdee36bafc2a32395bc7": "Everything quiet there? You sure you didn't spot anyone at the bunker? Very well then, I'll drop off the shipment there, give me a few hours."
       }
-    }
+    },
+    "IsStart": false
   },
   {
     "Id": "33a044bd63ecf52ac84e70ac",
@@ -2804,7 +2816,8 @@
             "EndValue": 99,
             "MaxValue": 300,
             "StartValue": 0,
-            "VariableName": "a29d7276ab2285ecc94a2200"
+            "VariableName": "a29d7276ab2285ecc94a2200",
+            "GroupId": 0
           }
         }
       },
@@ -2864,7 +2877,8 @@
             "EndValue": 199,
             "MaxValue": 300,
             "StartValue": 100,
-            "VariableName": "a29d7276ab2285ecc94a2200"
+            "VariableName": "a29d7276ab2285ecc94a2200",
+            "GroupId": 0
           }
         }
       },
@@ -2924,7 +2938,8 @@
             "EndValue": 299,
             "MaxValue": 300,
             "StartValue": 200,
-            "VariableName": "a29d7276ab2285ecc94a2200"
+            "VariableName": "a29d7276ab2285ecc94a2200",
+            "GroupId": 0
           }
         }
       },
@@ -3693,7 +3708,8 @@
         "ceb92589a5f749295b36e7c6": "Here, brought this along.",
         "e088c1bcca1b4445ef7b8ea4": "Perfect, thanks for that."
       }
-    }
+    },
+    "IsStart": false
   },
   {
     "Id": "a4a634c0c999794a9714f8cb",
@@ -3962,7 +3978,8 @@
             "EndValue": 99,
             "MaxValue": 300,
             "StartValue": 0,
-            "VariableName": "4619ac2895b60b7bca911a14"
+            "VariableName": "4619ac2895b60b7bca911a14",
+            "GroupId": 0
           }
         }
       },
@@ -4022,7 +4039,8 @@
             "EndValue": 199,
             "MaxValue": 300,
             "StartValue": 100,
-            "VariableName": "4619ac2895b60b7bca911a14"
+            "VariableName": "4619ac2895b60b7bca911a14",
+            "GroupId": 0
           }
         }
       },
@@ -4082,7 +4100,8 @@
             "EndValue": 299,
             "MaxValue": 300,
             "StartValue": 200,
-            "VariableName": "4619ac2895b60b7bca911a14"
+            "VariableName": "4619ac2895b60b7bca911a14",
+            "GroupId": 0
           }
         }
       },
@@ -4389,7 +4408,8 @@
         "9c1fe9b56b17367d5da387f7": "I stashed all of Ryba's Gear, let's hope Ref's people don't find any of it.",
         "235b4751a9b118e61b4e8f17": "Nice work man! Let's hope nobody finds all this shit now."
       }
-    }
+    },
+    "IsStart": false
   },
   {
     "Id": "9147a0782a2f932bbf22027d",
@@ -4658,7 +4678,8 @@
             "EndValue": 99,
             "MaxValue": 300,
             "StartValue": 0,
-            "VariableName": "28a32fed20b8ffc1e94b9984"
+            "VariableName": "28a32fed20b8ffc1e94b9984",
+            "GroupId": 0
           }
         }
       },
@@ -4718,7 +4739,8 @@
             "EndValue": 199,
             "MaxValue": 300,
             "StartValue": 100,
-            "VariableName": "28a32fed20b8ffc1e94b9984"
+            "VariableName": "28a32fed20b8ffc1e94b9984",
+            "GroupId": 0
           }
         }
       },
@@ -4778,7 +4800,8 @@
             "EndValue": 299,
             "MaxValue": 300,
             "StartValue": 200,
-            "VariableName": "28a32fed20b8ffc1e94b9984"
+            "VariableName": "28a32fed20b8ffc1e94b9984",
+            "GroupId": 0
           }
         }
       },
@@ -5085,7 +5108,8 @@
         "39a6f0358d82307c67cdd5d9": "The folders that we're looking for aren't there, but the traps are set, the next people who will walk in there will have an explosive surprise waiting for them...",
         "f10639785dd49dd3585c7474": "Shame that we couldn't find anything useful anymore, but it's good that you made the place a little unsafer for any more visitors."
       }
-    }
+    },
+    "IsStart": false
   },
   {
     "Id": "56a9f9d6636f66f08e46f5d1",
@@ -5354,7 +5378,8 @@
             "EndValue": 99,
             "MaxValue": 300,
             "StartValue": 0,
-            "VariableName": "86a0716a237e87f3ffaaaa4b"
+            "VariableName": "86a0716a237e87f3ffaaaa4b",
+            "GroupId": 0
           }
         }
       },
@@ -5414,7 +5439,8 @@
             "EndValue": 199,
             "MaxValue": 300,
             "StartValue": 100,
-            "VariableName": "86a0716a237e87f3ffaaaa4b"
+            "VariableName": "86a0716a237e87f3ffaaaa4b",
+            "GroupId": 0
           }
         }
       },
@@ -5474,7 +5500,8 @@
             "EndValue": 299,
             "MaxValue": 300,
             "StartValue": 200,
-            "VariableName": "86a0716a237e87f3ffaaaa4b"
+            "VariableName": "86a0716a237e87f3ffaaaa4b",
+            "GroupId": 0
           }
         }
       },
@@ -5781,6 +5808,7 @@
         "663fd0ebd0986b6e155184d1": "I found Lotus' contact, or what's left of him, his body is a few floors below in the Skyside building. I also took a look at the laptop and it seems broken, cameras should be up and running too, oh and by the way the stairs to empire are blocked off.",
         "3913a1747d21e47517996356": "That's everything for now, wait for Lotus to contact you, I'm done here for now, if you two need something from me again, you know where to find me, take care."
       }
-    }
+    },
+    "IsStart": false
   }
 ]

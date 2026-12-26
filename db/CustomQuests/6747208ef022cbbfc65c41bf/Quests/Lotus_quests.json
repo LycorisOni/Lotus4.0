@@ -376,7 +376,12 @@
     "startedMessageText": "67471f9c63d6ef6fe3ced898 startedMessageText",
     "successMessageText": "67471f9c63d6ef6fe3ced898 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67509b40ebc998b7d528d1a1": {
     "QuestName": "Quick Trip To ULTRA",
@@ -583,7 +588,12 @@
     "startedMessageText": "67509b40ebc998b7d528d1a1 startedMessageText",
     "successMessageText": "67509b40ebc998b7d528d1a1 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67509c43d96ffa5a7187c025": {
     "QuestName": "Shopping Spree",
@@ -858,7 +868,12 @@
     "startedMessageText": "67509c43d96ffa5a7187c025 startedMessageText",
     "successMessageText": "67509c43d96ffa5a7187c025 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67509cb7f4536e3f9382009b": {
     "QuestName": "Black Friday",
@@ -1128,7 +1143,12 @@
     "startedMessageText": "67509cb7f4536e3f9382009b startedMessageText",
     "successMessageText": "67509cb7f4536e3f9382009b successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67509d5ecf08e0fbf1764f36": {
     "QuestName": "Silence At ULTRA",
@@ -1568,7 +1588,12 @@
     "startedMessageText": "67509d5ecf08e0fbf1764f36 startedMessageText",
     "successMessageText": "67509d5ecf08e0fbf1764f36 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Discover"
+    "type": "Discover",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67509e7057be1b2849ca4f57": {
     "QuestName": "King Of ULTRA",
@@ -1954,7 +1979,12 @@
     "startedMessageText": "67509e7057be1b2849ca4f57 startedMessageText",
     "successMessageText": "67509e7057be1b2849ca4f57 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674720e808312fa336c68ee6": {
     "QuestName": "Fuelist - Part 1",
@@ -2291,7 +2321,12 @@
     "startedMessageText": "674720e808312fa336c68ee6 startedMessageText",
     "successMessageText": "674720e808312fa336c68ee6 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Discover"
+    "type": "Discover",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747235ed723d48c90cb644f": {
     "QuestName": "Fuelist - Part 2",
@@ -2647,7 +2682,12 @@
     "startedMessageText": "6747235ed723d48c90cb644f startedMessageText",
     "successMessageText": "6747235ed723d48c90cb644f successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674721e986f435b80234da65": {
     "QuestName": "Household Goods",
@@ -2860,7 +2900,12 @@
     "startedMessageText": "674721e986f435b80234da65 startedMessageText",
     "successMessageText": "674721e986f435b80234da65 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67472251414d587b8b36ba1f": {
     "QuestName": "Ammo Gathering",
@@ -3172,7 +3217,12 @@
     "startedMessageText": "67472251414d587b8b36ba1f startedMessageText",
     "successMessageText": "67472251414d587b8b36ba1f successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674722c60ad34fd118ec4c9e": {
     "QuestName": "Field Surgery",
@@ -3386,7 +3436,12 @@
     "startedMessageText": "674722c60ad34fd118ec4c9e startedMessageText",
     "successMessageText": "674722c60ad34fd118ec4c9e successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674723bdd56b0c5b295bb6a1": {
     "QuestName": "Home Depot",
@@ -4028,7 +4083,12 @@
     "startedMessageText": "674723bdd56b0c5b295bb6a1 startedMessageText",
     "successMessageText": "674723bdd56b0c5b295bb6a1 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67472495fb91486f4fb89cb3": {
     "QuestName": "Ready For Battle",
@@ -4353,7 +4413,12 @@
     "startedMessageText": "67472495fb91486f4fb89cb3 startedMessageText",
     "successMessageText": "67472495fb91486f4fb89cb3 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6766e795bcba079415915b6b": {
     "QuestName": "Keep Your Souvenirs",
@@ -4556,7 +4621,12 @@
     "startedMessageText": "6766e795bcba079415915b6b startedMessageText",
     "successMessageText": "6766e795bcba079415915b6b successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Multi"
+    "type": "Multi",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "677a55a0be2a8922dab9e040": {
     "QuestName": "Sixteen Tons Of Spare Parts",
@@ -5111,7 +5181,12 @@
     "startedMessageText": "677a55a0be2a8922dab9e040 startedMessageText",
     "successMessageText": "677a55a0be2a8922dab9e040 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67d769c37a074517a838b60b": {
     "QuestName": "A Whole Reserve Of Spare Parts",
@@ -9732,7 +9807,12 @@
     "startedMessageText": "677b03604996670857682f5c startedMessageText",
     "successMessageText": "677b03604996670857682f5c successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "677b04f244d35a69206ec4e4": {
     "QuestName": "Ghost Hunt",
@@ -10132,7 +10212,12 @@
     "startedMessageText": "677b04f244d35a69206ec4e4 startedMessageText",
     "successMessageText": "677b04f244d35a69206ec4e4 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674753f1d8d87605a4fcb912": {
     "QuestName": "Checkmate - Part 1",
@@ -10639,7 +10724,12 @@
     "startedMessageText": "674753f1d8d87605a4fcb912 startedMessageText",
     "successMessageText": "674753f1d8d87605a4fcb912 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674754bfd14fc231ec90d9d9": {
     "QuestName": "Checkmate - Part 2",
@@ -10921,7 +11011,12 @@
     "startedMessageText": "674754bfd14fc231ec90d9d9 startedMessageText",
     "successMessageText": "674754bfd14fc231ec90d9d9 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674755987736d5ac91837615": {
     "QuestName": "Checkmate - Part 3",
@@ -11474,7 +11569,12 @@
     "startedMessageText": "674755987736d5ac91837615 startedMessageText",
     "successMessageText": "674755987736d5ac91837615 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674756876ef598122bb9239d": {
     "QuestName": "Checkmate - Part 4",
@@ -11924,7 +12024,12 @@
     "startedMessageText": "674756876ef598122bb9239d startedMessageText",
     "successMessageText": "674756876ef598122bb9239d successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Discover"
+    "type": "Discover",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674757075b3b3631a4b3efd5": {
     "QuestName": "Checkmate - Part 5",
@@ -12170,7 +12275,12 @@
     "startedMessageText": "674757075b3b3631a4b3efd5 startedMessageText",
     "successMessageText": "674757075b3b3631a4b3efd5 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Discover"
+    "type": "Discover",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747575b5a841fdbf0ca37ae": {
     "QuestName": "Checkmate - Part 6",
@@ -12624,7 +12734,12 @@
     "startedMessageText": "6747575b5a841fdbf0ca37ae startedMessageText",
     "successMessageText": "6747575b5a841fdbf0ca37ae successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67475893d98f889c82fee39b": {
     "QuestName": "Light of the Lotus - Part 1",
@@ -13004,7 +13119,12 @@
     "startedMessageText": "67475893d98f889c82fee39b startedMessageText",
     "successMessageText": "67475893d98f889c82fee39b successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674758ea142f52a016ecd92d": {
     "QuestName": "Light of the Lotus - Part 2",
@@ -13416,7 +13536,12 @@
     "startedMessageText": "674758ea142f52a016ecd92d startedMessageText",
     "successMessageText": "674758ea142f52a016ecd92d successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67475931380e79bc84d831b9": {
     "QuestName": "Light of the Lotus - Part 3",
@@ -13838,7 +13963,12 @@
     "startedMessageText": "67475931380e79bc84d831b9 startedMessageText",
     "successMessageText": "67475931380e79bc84d831b9 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67475c58c8d4ae3b9baf7d38": {
     "QuestName": "Light of the Lotus - Part 4",
@@ -14063,7 +14193,12 @@
     "startedMessageText": "67475c58c8d4ae3b9baf7d38 startedMessageText",
     "successMessageText": "67475c58c8d4ae3b9baf7d38 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67475dbb321ddf314e6fbcad": {
     "QuestName": "Light of the Lotus - Part 5",
@@ -14431,7 +14566,12 @@
     "startedMessageText": "67475dbb321ddf314e6fbcad startedMessageText",
     "successMessageText": "67475dbb321ddf314e6fbcad successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67475e21aeda0864d4faf7c4": {
     "QuestName": "Light of the Lotus - Part 6",
@@ -14891,7 +15031,12 @@
     "startedMessageText": "67475e21aeda0864d4faf7c4 startedMessageText",
     "successMessageText": "67475e21aeda0864d4faf7c4 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674763ebeceb4fed8a506543": {
     "QuestName": "Light of the Lotus - Part 7",
@@ -15246,7 +15391,12 @@
     "startedMessageText": "674763ebeceb4fed8a506543 startedMessageText",
     "successMessageText": "674763ebeceb4fed8a506543 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674764d429eb6b5966202149": {
     "QuestName": "Light of the Lotus - Part 8",
@@ -15708,7 +15858,12 @@
     "startedMessageText": "674764d429eb6b5966202149 startedMessageText",
     "successMessageText": "674764d429eb6b5966202149 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674765571af3e5be54af699a": {
     "QuestName": "Light of the Lotus - Part 9",
@@ -16220,7 +16375,12 @@
     "startedMessageText": "674765571af3e5be54af699a startedMessageText",
     "successMessageText": "674765571af3e5be54af699a successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747652eea4bfbdfa2e46ab4": {
     "QuestName": "Light of the Lotus - Part 10",
@@ -16399,7 +16559,12 @@
     "startedMessageText": "6747652eea4bfbdfa2e46ab4 startedMessageText",
     "successMessageText": "6747652eea4bfbdfa2e46ab4 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Loyalty"
+    "type": "Loyalty",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747659d16e95b47fe2caa09": {
     "QuestName": "Light of the Lotus - Part 11",
@@ -16776,7 +16941,12 @@
     "startedMessageText": "6747659d16e95b47fe2caa09 startedMessageText",
     "successMessageText": "6747659d16e95b47fe2caa09 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674766077f5e08878af90bc8": {
     "QuestName": "Light of the Lotus - Part 12",
@@ -17144,7 +17314,12 @@
     "startedMessageText": "674766077f5e08878af90bc8 startedMessageText",
     "successMessageText": "674766077f5e08878af90bc8 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747666815fa03b3fc03a041": {
     "QuestName": "Light of the Lotus - Part 13",
@@ -17723,7 +17898,12 @@
     "startedMessageText": "6747666815fa03b3fc03a041 startedMessageText",
     "successMessageText": "6747666815fa03b3fc03a041 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67476842ad02e25c2e1b92ad": {
     "QuestName": "Light of the Lotus - Part 14",
@@ -18324,7 +18504,12 @@
     "startedMessageText": "67476842ad02e25c2e1b92ad startedMessageText",
     "successMessageText": "67476842ad02e25c2e1b92ad successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Completion"
+    "type": "Completion",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674768fd740e1d790ed07302": {
     "QuestName": "Light of the Lotus - Part 15",
@@ -18700,7 +18885,12 @@
     "startedMessageText": "674768fd740e1d790ed07302 startedMessageText",
     "successMessageText": "674768fd740e1d790ed07302 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747b30780131eae6aa2cc23": {
     "QuestName": "Light of the Lotus - Part 16",
@@ -19435,7 +19625,12 @@
     "startedMessageText": "6747b30780131eae6aa2cc23 startedMessageText",
     "successMessageText": "6747b30780131eae6aa2cc23 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747b568ffb78dbbb8a7968d": {
     "QuestName": "Light of the Lotus - Part 17",
@@ -19798,7 +19993,12 @@
     "startedMessageText": "6747b568ffb78dbbb8a7968d startedMessageText",
     "successMessageText": "6747b568ffb78dbbb8a7968d successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747b5ed539d24e909acae8f": {
     "QuestName": "Light of the Lotus - Part 18",
@@ -20356,7 +20556,12 @@
     "startedMessageText": "6747b5ed539d24e909acae8f startedMessageText",
     "successMessageText": "6747b5ed539d24e909acae8f successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747b6d1b00b3bfcb6b02f94": {
     "QuestName": "Light of the Lotus - Part 19",
@@ -20919,7 +21124,12 @@
     "startedMessageText": "6747b6d1b00b3bfcb6b02f94 startedMessageText",
     "successMessageText": "6747b6d1b00b3bfcb6b02f94 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Discover"
+    "type": "Discover",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747b877505baa44d501d079": {
     "QuestName": "Light of the Lotus - Part 20",
@@ -21411,7 +21621,12 @@
     "startedMessageText": "6747b877505baa44d501d079 startedMessageText",
     "successMessageText": "6747b877505baa44d501d079 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Merchant"
+    "type": "Merchant",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6798d6406ad52e1849131aee": {
     "QuestName": "Mercenaries Missing",
@@ -21890,7 +22105,12 @@
     "startedMessageText": "6798d6406ad52e1849131aee startedMessageText",
     "successMessageText": "6798d6406ad52e1849131aee successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6798d8529b81f1d84eac7c67": {
     "QuestName": "One Step Closer",
@@ -22064,7 +22284,12 @@
     "startedMessageText": "6798d8529b81f1d84eac7c67 startedMessageText",
     "successMessageText": "6798d8529b81f1d84eac7c67 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Completion"
+    "type": "Completion",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6798e18f1094b3f0d0978e8e": {
     "QuestName": "Information Wanted",
@@ -22551,7 +22776,12 @@
     "startedMessageText": "6798e18f1094b3f0d0978e8e startedMessageText",
     "successMessageText": "6798e18f1094b3f0d0978e8e successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Loyalty"
+    "type": "Loyalty",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67990658c4c1cec1f75c13ba": {
     "QuestName": "A Surprising Find",
@@ -22999,7 +23229,12 @@
     "startedMessageText": "67990658c4c1cec1f75c13ba startedMessageText",
     "successMessageText": "67990658c4c1cec1f75c13ba successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Discover"
+    "type": "Discover",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6799286d2c0cbcd521bf44dd": {
     "QuestName": "An Interesting Opportunity",
@@ -23312,7 +23547,12 @@
     "startedMessageText": "6799286d2c0cbcd521bf44dd startedMessageText",
     "successMessageText": "6799286d2c0cbcd521bf44dd successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Discover"
+    "type": "Discover",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "679b8e71679cb913c9103bee": {
     "QuestName": "The Next Lead",
@@ -23472,7 +23712,12 @@
     "startedMessageText": "679b8e71679cb913c9103bee startedMessageText",
     "successMessageText": "679b8e71679cb913c9103bee successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "679b97a57b4662b8eac3540a": {
     "QuestName": "Search Warrant",
@@ -24037,7 +24282,12 @@
     "startedMessageText": "679b97a57b4662b8eac3540a startedMessageText",
     "successMessageText": "679b97a57b4662b8eac3540a successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Discover"
+    "type": "Discover",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67966e33a1a7e9077af54709": {
     "QuestName": "Throwing Out The Bait",
@@ -24590,7 +24840,12 @@
     "startedMessageText": "67966e33a1a7e9077af54709 startedMessageText",
     "successMessageText": "67966e33a1a7e9077af54709 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6796764b2cf9f076f16717d4": {
     "QuestName": "Planting The Evidence - Part 1",
@@ -25243,7 +25498,12 @@
     "startedMessageText": "6796764b2cf9f076f16717d4 startedMessageText",
     "successMessageText": "6796764b2cf9f076f16717d4 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Discover"
+    "type": "Discover",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67967b160fcf8aff0d6447d2": {
     "QuestName": "Planting The Evidence - Part 2",
@@ -25837,7 +26097,12 @@
     "startedMessageText": "67967b160fcf8aff0d6447d2 startedMessageText",
     "successMessageText": "67967b160fcf8aff0d6447d2 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Discover"
+    "type": "Discover",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67975a790a4f9c2f44fe2911": {
     "QuestName": "Providing The Evidence",
@@ -25981,7 +26246,12 @@
     "startedMessageText": "67975a790a4f9c2f44fe2911 startedMessageText",
     "successMessageText": "67975a790a4f9c2f44fe2911 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Standing"
+    "type": "Standing",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67488670a9bfa58a5cedbf78": {
     "QuestName": "Tower Surveillance",
@@ -26308,7 +26578,12 @@
     "startedMessageText": "67488670a9bfa58a5cedbf78 startedMessageText",
     "successMessageText": "67488670a9bfa58a5cedbf78 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674884a3ebf5b8cdbf739bd8": {
     "QuestName": "Sending A Message",
@@ -26640,7 +26915,12 @@
     "startedMessageText": "674884a3ebf5b8cdbf739bd8 startedMessageText",
     "successMessageText": "674884a3ebf5b8cdbf739bd8 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747b8d6b8b522e15a7aa392": {
     "QuestName": "Land Of Opportunities",
@@ -27073,7 +27353,12 @@
     "startedMessageText": "6747b8d6b8b522e15a7aa392 startedMessageText",
     "successMessageText": "6747b8d6b8b522e15a7aa392 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Loyalty"
+    "type": "Loyalty",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747b920719aa1658981f7d1": {
     "QuestName": "A Merchant's Best Friend",
@@ -27562,7 +27847,12 @@
     "startedMessageText": "6747b920719aa1658981f7d1 startedMessageText",
     "successMessageText": "6747b920719aa1658981f7d1 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Loyalty"
+    "type": "Loyalty",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "677b4541f0e406dc6526e7aa": {
     "QuestName": "Controlling The Market",
@@ -27899,7 +28189,12 @@
     "startedMessageText": "677b4541f0e406dc6526e7aa startedMessageText",
     "successMessageText": "677b4541f0e406dc6526e7aa successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Merchant"
+    "type": "Merchant",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747b9fb1a03abf3f630ae1f": {
     "QuestName": "New Dealer In Town",
@@ -28331,7 +28626,12 @@
     "startedMessageText": "6747b9fb1a03abf3f630ae1f startedMessageText",
     "successMessageText": "6747b9fb1a03abf3f630ae1f successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Merchant"
+    "type": "Merchant",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747ba84ea3a80b532e68ad6": {
     "QuestName": "Special Collection",
@@ -28710,7 +29010,12 @@
     "startedMessageText": "6747ba84ea3a80b532e68ad6 startedMessageText",
     "successMessageText": "6747ba84ea3a80b532e68ad6 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67f0fe25a1cd83e3b2ec082f": {
     "QuestName": "Look No Further",
@@ -29308,7 +29613,12 @@
     "startedMessageText": "676ace5f69e9afec028e5221 startedMessageText",
     "successMessageText": "676ace5f69e9afec028e5221 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747bfd667581ad41fc4a9de": {
     "QuestName": "Okhotnik",
@@ -29773,7 +30083,12 @@
     "startedMessageText": "6747bfd667581ad41fc4a9de startedMessageText",
     "successMessageText": "6747bfd667581ad41fc4a9de successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "676b0de9ab6151bd15ce350e": {
     "QuestName": "Dangerous Tools",
@@ -30228,7 +30543,12 @@
     "startedMessageText": "676b0de9ab6151bd15ce350e startedMessageText",
     "successMessageText": "676b0de9ab6151bd15ce350e successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747c136681e886c4f32ec2d": {
     "QuestName": "Goddamn Traitor!",
@@ -30783,7 +31103,12 @@
     "startedMessageText": "6747c136681e886c4f32ec2d startedMessageText",
     "successMessageText": "6747c136681e886c4f32ec2d successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747c182942fe0faa5478a5e": {
     "QuestName": "Bear Hunter",
@@ -31407,7 +31732,12 @@
     "startedMessageText": "6747c182942fe0faa5478a5e startedMessageText",
     "successMessageText": "6747c182942fe0faa5478a5e successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747c236e7360000d2cdffb9": {
     "QuestName": "A Friend From the East",
@@ -31904,7 +32234,12 @@
     "startedMessageText": "6747c236e7360000d2cdffb9 startedMessageText",
     "successMessageText": "6747c236e7360000d2cdffb9 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674880a157d7033368abfe10": {
     "QuestName": "Alpinist",
@@ -32646,7 +32981,12 @@
     "startedMessageText": "674880a157d7033368abfe10 startedMessageText",
     "successMessageText": "674880a157d7033368abfe10 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Multi"
+    "type": "Multi",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674881a4c92b70c1d05f7f84": {
     "QuestName": "Woodkeeper Gang",
@@ -33385,7 +33725,12 @@
     "startedMessageText": "674881a4c92b70c1d05f7f84 startedMessageText",
     "successMessageText": "674881a4c92b70c1d05f7f84 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Multi"
+    "type": "Multi",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674882212efab0d994eabacb": {
     "QuestName": "Russian Pitviper",
@@ -33788,7 +34133,12 @@
     "startedMessageText": "674882212efab0d994eabacb startedMessageText",
     "successMessageText": "674882212efab0d994eabacb successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674882b91e3043f208409ba5": {
     "QuestName": "One Shot, One Kill",
@@ -34538,7 +34888,12 @@
     "startedMessageText": "674882b91e3043f208409ba5 startedMessageText",
     "successMessageText": "674882b91e3043f208409ba5 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674dd931e687ffb6dba76b68": {
     "QuestName": "The Hunter Becomes The Hunted",
@@ -34826,7 +35181,12 @@
     "startedMessageText": "674dd931e687ffb6dba76b68 startedMessageText",
     "successMessageText": "674dd931e687ffb6dba76b68 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6769f36baded384a687d97a1": {
     "QuestName": "Old But Gold - Part 1",
@@ -35093,7 +35453,12 @@
     "startedMessageText": "6769f36baded384a687d97a1 startedMessageText",
     "successMessageText": "6769f36baded384a687d97a1 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6769f51c43d1569d59e3c397": {
     "QuestName": "Old But Gold - Part 2",
@@ -35291,7 +35656,12 @@
     "startedMessageText": "6769f51c43d1569d59e3c397 startedMessageText",
     "successMessageText": "6769f51c43d1569d59e3c397 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6769f68fa4eb1eafdf31d38c": {
     "QuestName": "Old But Gold - Part 3",
@@ -35601,7 +35971,12 @@
     "startedMessageText": "6769f68fa4eb1eafdf31d38c startedMessageText",
     "successMessageText": "6769f68fa4eb1eafdf31d38c successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "676aca14fe90a5a838dd04c3": {
     "QuestName": "Old But Gold - Part 4",
@@ -35825,7 +36200,12 @@
     "startedMessageText": "676aca14fe90a5a838dd04c3 startedMessageText",
     "successMessageText": "676aca14fe90a5a838dd04c3 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "676acb5bc60f9d06283a2234": {
     "QuestName": "Old But Gold - Part 5",
@@ -36191,7 +36571,12 @@
     "startedMessageText": "676acb5bc60f9d06283a2234 startedMessageText",
     "successMessageText": "676acb5bc60f9d06283a2234 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67472503ea7a07fc5c20b8a4": {
     "QuestName": "RUAF Infiltrator - Part 1",
@@ -36527,7 +36912,12 @@
     "startedMessageText": "67472503ea7a07fc5c20b8a4 startedMessageText",
     "successMessageText": "67472503ea7a07fc5c20b8a4 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674725ff49d0b6a4089163d2": {
     "QuestName": "RUAF Infiltrator - Part 2",
@@ -36879,7 +37269,12 @@
     "startedMessageText": "674725ff49d0b6a4089163d2 startedMessageText",
     "successMessageText": "674725ff49d0b6a4089163d2 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747268e69275427dffb78f7": {
     "QuestName": "RUAF Infiltrator - Part 3",
@@ -37717,7 +38112,12 @@
     "startedMessageText": "6747268e69275427dffb78f7 startedMessageText",
     "successMessageText": "6747268e69275427dffb78f7 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674727f9beeec883a8b733e4": {
     "QuestName": "RUAF Infiltrator - Part 4",
@@ -38066,7 +38466,12 @@
     "startedMessageText": "674727f9beeec883a8b733e4 startedMessageText",
     "successMessageText": "674727f9beeec883a8b733e4 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674728d52fe62c289180baf3": {
     "QuestName": "RUAF Infiltrator - Part 5",
@@ -38621,7 +39026,12 @@
     "startedMessageText": "674728d52fe62c289180baf3 startedMessageText",
     "successMessageText": "674728d52fe62c289180baf3 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67472a02e64a37a015c27d4a": {
     "QuestName": "RUAF Infiltrator - Part 6",
@@ -39195,7 +39605,12 @@
     "startedMessageText": "67472a02e64a37a015c27d4a startedMessageText",
     "successMessageText": "67472a02e64a37a015c27d4a successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67516c77476efeef09be34a1": {
     "QuestName": "Getting Familiar With Weapons - Part 1",
@@ -39393,7 +39808,12 @@
     "startedMessageText": "67516c77476efeef09be34a1 startedMessageText",
     "successMessageText": "67516c77476efeef09be34a1 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "WeaponAssembly"
+    "type": "WeaponAssembly",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6751718a8b3f5b546858efb2": {
     "QuestName": "Getting Familiar With Weapons - Part 2",
@@ -39574,7 +39994,12 @@
     "startedMessageText": "6751718a8b3f5b546858efb2 startedMessageText",
     "successMessageText": "6751718a8b3f5b546858efb2 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "WeaponAssembly"
+    "type": "WeaponAssembly",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6751751f0e38a97dbe6a3d91": {
     "QuestName": "Getting Familiar With Weapons - Part 3",
@@ -39787,7 +40212,12 @@
     "startedMessageText": "6751751f0e38a97dbe6a3d91 startedMessageText",
     "successMessageText": "6751751f0e38a97dbe6a3d91 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "WeaponAssembly"
+    "type": "WeaponAssembly",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67618f93c508b3ae798a0239": {
     "QuestName": "Tools To Work With - Part 1",
@@ -40080,7 +40510,12 @@
     "startedMessageText": "67618f93c508b3ae798a0239 startedMessageText",
     "successMessageText": "67618f93c508b3ae798a0239 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "WeaponAssembly"
+    "type": "WeaponAssembly",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "675a456b801bb92dae60542e": {
     "QuestName": "Tools To Work With - Part 2",
@@ -40336,7 +40771,12 @@
     "startedMessageText": "675a456b801bb92dae60542e startedMessageText",
     "successMessageText": "675a456b801bb92dae60542e successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "WeaponAssembly"
+    "type": "WeaponAssembly",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67618aad83c2ba931e036514": {
     "QuestName": "Tools To Work With - Part 3",
@@ -40654,7 +41094,12 @@
     "startedMessageText": "67618aad83c2ba931e036514 startedMessageText",
     "successMessageText": "67618aad83c2ba931e036514 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "WeaponAssembly"
+    "type": "WeaponAssembly",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6761944135ddfb7470a330e4": {
     "QuestName": "Tools To Work With - Part 4",
@@ -40972,7 +41417,12 @@
     "startedMessageText": "6761944135ddfb7470a330e4 startedMessageText",
     "successMessageText": "6761944135ddfb7470a330e4 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "WeaponAssembly"
+    "type": "WeaponAssembly",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6761ab808567eefeff44ec2a": {
     "QuestName": "Tools To Work With - Part 5",
@@ -41341,7 +41791,12 @@
     "startedMessageText": "6761ab808567eefeff44ec2a startedMessageText",
     "successMessageText": "6761ab808567eefeff44ec2a successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "WeaponAssembly"
+    "type": "WeaponAssembly",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6761af40a082b41fbbe3e001": {
     "QuestName": "Tools To Work With - Part 6",
@@ -41656,7 +42111,12 @@
     "startedMessageText": "6761af40a082b41fbbe3e001 startedMessageText",
     "successMessageText": "6761af40a082b41fbbe3e001 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "WeaponAssembly"
+    "type": "WeaponAssembly",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6761b116ffdb1b7a8a15d224": {
     "QuestName": "Tools To Work With - Part 7",
@@ -41972,7 +42432,12 @@
     "startedMessageText": "6761b116ffdb1b7a8a15d224 startedMessageText",
     "successMessageText": "6761b116ffdb1b7a8a15d224 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "WeaponAssembly"
+    "type": "WeaponAssembly",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6761b2806123cbc248407012": {
     "QuestName": "Tools To Work With - Part 8",
@@ -42376,7 +42841,12 @@
     "startedMessageText": "6761b2806123cbc248407012 startedMessageText",
     "successMessageText": "6761b2806123cbc248407012 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "WeaponAssembly"
+    "type": "WeaponAssembly",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6761b415c09eec912bb4de63": {
     "QuestName": "Tools To Work With - Part 9",
@@ -42698,7 +43168,12 @@
     "startedMessageText": "6761b415c09eec912bb4de63 startedMessageText",
     "successMessageText": "6761b415c09eec912bb4de63 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "WeaponAssembly"
+    "type": "WeaponAssembly",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6761b5c9b3bcd9ade203f808": {
     "QuestName": "Tools To Work With - Part 10",
@@ -43012,7 +43487,12 @@
     "startedMessageText": "6761b5c9b3bcd9ade203f808 startedMessageText",
     "successMessageText": "6761b5c9b3bcd9ade203f808 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "WeaponAssembly"
+    "type": "WeaponAssembly",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6761b7767e572e2e09758ad0": {
     "QuestName": "Tools To Work With - Part 11",
@@ -43383,7 +43863,12 @@
     "startedMessageText": "6761b7767e572e2e09758ad0 startedMessageText",
     "successMessageText": "6761b7767e572e2e09758ad0 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "WeaponAssembly"
+    "type": "WeaponAssembly",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6761ba4e01c1c7be63671968": {
     "QuestName": "Tools To Work With - Part 12",
@@ -43704,7 +44189,12 @@
     "startedMessageText": "6761ba4e01c1c7be63671968 startedMessageText",
     "successMessageText": "6761ba4e01c1c7be63671968 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "WeaponAssembly"
+    "type": "WeaponAssembly",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6761bd93d87008565f79d473": {
     "QuestName": "Tools To Work With - Part 13",
@@ -44133,7 +44623,12 @@
     "startedMessageText": "6761bd93d87008565f79d473 startedMessageText",
     "successMessageText": "6761bd93d87008565f79d473 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "WeaponAssembly"
+    "type": "WeaponAssembly",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6761c02c5d4826402dd81b96": {
     "QuestName": "Tools To Work With - Part 14",
@@ -44554,7 +45049,12 @@
     "startedMessageText": "6761c02c5d4826402dd81b96 startedMessageText",
     "successMessageText": "6761c02c5d4826402dd81b96 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "WeaponAssembly"
+    "type": "WeaponAssembly",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6761c1e41e5ad9a96c8921a3": {
     "QuestName": "Tools To Work With - Part 15",
@@ -44981,7 +45481,12 @@
     "startedMessageText": "6761c1e41e5ad9a96c8921a3 startedMessageText",
     "successMessageText": "6761c1e41e5ad9a96c8921a3 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "WeaponAssembly"
+    "type": "WeaponAssembly",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67e7223dc0c2680d41126188": {
     "QuestName": "Tools To Work With - Part 16",
@@ -46303,7 +46808,12 @@
     "startedMessageText": "67472ac35a736a84d3d9efc5 startedMessageText",
     "successMessageText": "67472ac35a736a84d3d9efc5 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67472d3df3e373a389e47c89": {
     "QuestName": "Carrier - Part 2",
@@ -46556,7 +47066,12 @@
     "startedMessageText": "67472d3df3e373a389e47c89 startedMessageText",
     "successMessageText": "67472d3df3e373a389e47c89 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67472de565eb520c7a8af1a5": {
     "QuestName": "Safecracker - Part 1",
@@ -46887,7 +47402,12 @@
     "startedMessageText": "67472de565eb520c7a8af1a5 startedMessageText",
     "successMessageText": "67472de565eb520c7a8af1a5 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67472e2e0de022e6d88c5efb": {
     "QuestName": "Safecracker - Part 2",
@@ -47365,7 +47885,12 @@
     "startedMessageText": "67472e2e0de022e6d88c5efb startedMessageText",
     "successMessageText": "67472e2e0de022e6d88c5efb successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67472e831d2ad53e655d30e6": {
     "QuestName": "Narcotic - Part 1",
@@ -47673,7 +48198,12 @@
     "startedMessageText": "67472e831d2ad53e655d30e6 startedMessageText",
     "successMessageText": "67472e831d2ad53e655d30e6 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67699b1421e57b1c6415f6c3": {
     "QuestName": "Narcotic - Part 2",
@@ -48003,7 +48533,12 @@
     "startedMessageText": "67699b1421e57b1c6415f6c3 startedMessageText",
     "successMessageText": "67699b1421e57b1c6415f6c3 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67699dc535f6bb1f5781c4cc": {
     "QuestName": "Narcotic - Part 3",
@@ -48370,7 +48905,12 @@
     "startedMessageText": "67699dc535f6bb1f5781c4cc startedMessageText",
     "successMessageText": "67699dc535f6bb1f5781c4cc successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747508429ca66164b39e637": {
     "QuestName": "Narcotic - Part 4",
@@ -48784,7 +49324,12 @@
     "startedMessageText": "6747508429ca66164b39e637 startedMessageText",
     "successMessageText": "6747508429ca66164b39e637 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674750fa37089121191b7d6f": {
     "QuestName": "Narcotic - Part 5",
@@ -49421,7 +49966,12 @@
     "startedMessageText": "674750fa37089121191b7d6f startedMessageText",
     "successMessageText": "674750fa37089121191b7d6f successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674751d636b2485baddcf5cc": {
     "QuestName": "Pokloneniye - Part 1",
@@ -49849,7 +50399,12 @@
     "startedMessageText": "674751d636b2485baddcf5cc startedMessageText",
     "successMessageText": "674751d636b2485baddcf5cc successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67475302960eb9c091be4cd1": {
     "QuestName": "Pokloneniye - Part 2",
@@ -50093,7 +50648,12 @@
     "startedMessageText": "67475302960eb9c091be4cd1 startedMessageText",
     "successMessageText": "67475302960eb9c091be4cd1 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674753a03ebe62863feec9fb": {
     "QuestName": "Pokloneniye - Part 3",
@@ -50435,7 +50995,12 @@
     "startedMessageText": "674753a03ebe62863feec9fb startedMessageText",
     "successMessageText": "674753a03ebe62863feec9fb successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747bf604962f99c343a7927": {
     "QuestName": "PMC Training - First Aid - Part 1",
@@ -50596,7 +51161,12 @@
     "startedMessageText": "6747bf604962f99c343a7927 startedMessageText",
     "successMessageText": "6747bf604962f99c343a7927 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Skill"
+    "type": "Skill",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c51c87a7c00a9e9e891706": {
     "QuestName": "PMC Training - First Aid - Part 2",
@@ -50744,7 +51314,12 @@
     "startedMessageText": "66c51c87a7c00a9e9e891706 startedMessageText",
     "successMessageText": "66c51c87a7c00a9e9e891706 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Skill"
+    "type": "Skill",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c51c8c2efa5cee3b8326a3": {
     "QuestName": "PMC Training - First Aid - Part 3",
@@ -50942,7 +51517,12 @@
     "startedMessageText": "66c51c8c2efa5cee3b8326a3 startedMessageText",
     "successMessageText": "66c51c8c2efa5cee3b8326a3 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Skill"
+    "type": "Skill",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c51c9298f84f4a15184520": {
     "QuestName": "PMC Training - First Aid - Part 4",
@@ -51279,7 +51859,12 @@
     "startedMessageText": "66c51c9298f84f4a15184520 startedMessageText",
     "successMessageText": "66c51c9298f84f4a15184520 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Skill"
+    "type": "Skill",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c51c97bf84ff530148f164": {
     "QuestName": "PMC Training - First Aid - Part 5",
@@ -51631,7 +52216,12 @@
     "startedMessageText": "66c51c97bf84ff530148f164 startedMessageText",
     "successMessageText": "66c51c97bf84ff530148f164 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Skill"
+    "type": "Skill",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747be6cac417a049759b0a8": {
     "QuestName": "PMC Training - Looter - Part 1",
@@ -51808,7 +52398,12 @@
     "startedMessageText": "6747be6cac417a049759b0a8 startedMessageText",
     "successMessageText": "6747be6cac417a049759b0a8 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Skill"
+    "type": "Skill",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c021dc9289486ef682c2e4": {
     "QuestName": "PMC Training - Looter - Part 2",
@@ -51947,7 +52542,12 @@
     "startedMessageText": "66c021dc9289486ef682c2e4 startedMessageText",
     "successMessageText": "66c021dc9289486ef682c2e4 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Skill"
+    "type": "Skill",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c155ada8d7150863c89499": {
     "QuestName": "PMC Training - Looter - Part 3",
@@ -52134,7 +52734,12 @@
     "startedMessageText": "66c155ada8d7150863c89499 startedMessageText",
     "successMessageText": "66c155ada8d7150863c89499 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Skill"
+    "type": "Skill",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c156226ac87e4431cb0feb": {
     "QuestName": "PMC Training - Looter - Part 4",
@@ -52339,7 +52944,12 @@
     "startedMessageText": "66c156226ac87e4431cb0feb startedMessageText",
     "successMessageText": "66c156226ac87e4431cb0feb successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Skill"
+    "type": "Skill",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c1565e796a61e8a711e6d9": {
     "QuestName": "PMC Training - Looter - Part 5",
@@ -52592,7 +53202,12 @@
     "startedMessageText": "66c1565e796a61e8a711e6d9 startedMessageText",
     "successMessageText": "66c1565e796a61e8a711e6d9 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Skill"
+    "type": "Skill",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747beb0723e16cc522b30a9": {
     "QuestName": "PMC Training - Infantry - Part 1",
@@ -52793,7 +53408,12 @@
     "startedMessageText": "6747beb0723e16cc522b30a9 startedMessageText",
     "successMessageText": "6747beb0723e16cc522b30a9 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Skill"
+    "type": "Skill",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c244489cd554035b1ba245": {
     "QuestName": "PMC Training - Infantry - Part 2",
@@ -52995,7 +53615,12 @@
     "startedMessageText": "66c244489cd554035b1ba245 startedMessageText",
     "successMessageText": "66c244489cd554035b1ba245 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Skill"
+    "type": "Skill",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c246975c91c78198d4077c": {
     "QuestName": "PMC Training - Infantry - Part 3",
@@ -53299,7 +53924,12 @@
     "startedMessageText": "66c246975c91c78198d4077c startedMessageText",
     "successMessageText": "66c246975c91c78198d4077c successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Skill"
+    "type": "Skill",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c24845a671c1a1aa170372": {
     "QuestName": "PMC Training - Infantry - Part 4",
@@ -53780,7 +54410,12 @@
     "startedMessageText": "66c24845a671c1a1aa170372 startedMessageText",
     "successMessageText": "66c24845a671c1a1aa170372 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c249657e6d87ebf458f0bf": {
     "QuestName": "PMC Training - Infantry - Part 5",
@@ -54117,7 +54752,12 @@
     "startedMessageText": "66c249657e6d87ebf458f0bf startedMessageText",
     "successMessageText": "66c249657e6d87ebf458f0bf successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747beeab265397e48b7562c": {
     "QuestName": "PMC Training - Close Quarter Combat - Part 1",
@@ -54267,7 +54907,12 @@
     "startedMessageText": "6747beeab265397e48b7562c startedMessageText",
     "successMessageText": "6747beeab265397e48b7562c successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Skill"
+    "type": "Skill",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c2cc6417dbf45d9955c794": {
     "QuestName": "PMC Training - Close Quarter Combat - Part 2",
@@ -54551,7 +55196,12 @@
     "startedMessageText": "66c2cc6417dbf45d9955c794 startedMessageText",
     "successMessageText": "66c2cc6417dbf45d9955c794 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c3c609fbd11916a455405a": {
     "QuestName": "PMC Training - Close Quarter Combat - Part 3",
@@ -54824,7 +55474,12 @@
     "startedMessageText": "66c3c609fbd11916a455405a startedMessageText",
     "successMessageText": "66c3c609fbd11916a455405a successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c3ccf91d8e4df0710ee395": {
     "QuestName": "PMC Training - Close Quarter Combat - Part 4",
@@ -55235,7 +55890,12 @@
     "startedMessageText": "66c3ccf91d8e4df0710ee395 startedMessageText",
     "successMessageText": "66c3ccf91d8e4df0710ee395 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c3d0b3aca099bef346ecc6": {
     "QuestName": "PMC Training - Close Quarter Combat - Part 5",
@@ -55667,7 +56327,12 @@
     "startedMessageText": "66c3d0b3aca099bef346ecc6 startedMessageText",
     "successMessageText": "66c3d0b3aca099bef346ecc6 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747bf2633dcfc282d417efe": {
     "QuestName": "PMC Training - Marksmanship - Part 1",
@@ -55949,7 +56614,12 @@
     "startedMessageText": "6747bf2633dcfc282d417efe startedMessageText",
     "successMessageText": "6747bf2633dcfc282d417efe successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c3f214cb3b751f05e418d4": {
     "QuestName": "PMC Training - Marksmanship - Part 2",
@@ -56240,7 +56910,12 @@
     "startedMessageText": "66c3f214cb3b751f05e418d4 startedMessageText",
     "successMessageText": "66c3f214cb3b751f05e418d4 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c3fa32b966223ebb542e27": {
     "QuestName": "PMC Training - Marksmanship - Part 3",
@@ -56623,7 +57298,12 @@
     "startedMessageText": "66c3fa32b966223ebb542e27 startedMessageText",
     "successMessageText": "66c3fa32b966223ebb542e27 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c404ba2bd9c56b380a89d7": {
     "QuestName": "PMC Training - Marksmanship - Part 4",
@@ -57115,7 +57795,12 @@
     "startedMessageText": "66c404ba2bd9c56b380a89d7 startedMessageText",
     "successMessageText": "66c404ba2bd9c56b380a89d7 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "66c40852e32a65ddf98e38f8": {
     "QuestName": "PMC Training - Marksmanship - Part 5",
@@ -57524,7 +58209,12 @@
     "startedMessageText": "66c40852e32a65ddf98e38f8 startedMessageText",
     "successMessageText": "66c40852e32a65ddf98e38f8 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6769dddf9e215aa4c1874dd3": {
     "QuestName": "Tarkov Sweeper - Part 1",
@@ -57726,7 +58416,12 @@
     "startedMessageText": "6769dddf9e215aa4c1874dd3 startedMessageText",
     "successMessageText": "6769dddf9e215aa4c1874dd3 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6769e299431e125fdf3f6418": {
     "QuestName": "Tarkov Sweeper - Part 2",
@@ -58001,7 +58696,12 @@
     "startedMessageText": "6769e299431e125fdf3f6418 startedMessageText",
     "successMessageText": "6769e299431e125fdf3f6418 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6769e445b00ee084f16bbfbb": {
     "QuestName": "Tarkov Sweeper - Part 3",
@@ -58335,7 +59035,12 @@
     "startedMessageText": "6769e445b00ee084f16bbfbb startedMessageText",
     "successMessageText": "6769e445b00ee084f16bbfbb successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67d7fa81e32b6be5326c4935": {
     "QuestName": "Tarkov Sweeper - Part 4",
@@ -60300,7 +61005,12 @@
     "startedMessageText": "6769e676aaf099da20b7d467 startedMessageText",
     "successMessageText": "6769e676aaf099da20b7d467 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6769ef9901adb8c734063eae": {
     "QuestName": "Knowing How To Counter - Part 2",
@@ -60665,7 +61375,12 @@
     "startedMessageText": "6769ef9901adb8c734063eae startedMessageText",
     "successMessageText": "6769ef9901adb8c734063eae successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6769f0be9610d5eb0d23e7cc": {
     "QuestName": "Knowing How To Counter - Part 3",
@@ -60943,7 +61658,12 @@
     "startedMessageText": "6769f0be9610d5eb0d23e7cc startedMessageText",
     "successMessageText": "6769f0be9610d5eb0d23e7cc successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67517b14e12814c596f01bd0": {
     "QuestName": "Taking Every Round Into Account - Part 1",
@@ -61191,7 +61911,12 @@
     "startedMessageText": "67517b14e12814c596f01bd0 startedMessageText",
     "successMessageText": "67517b14e12814c596f01bd0 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67517bceebe6088837aa2dab": {
     "QuestName": "Taking Every Round Into Account - Part 2",
@@ -61436,7 +62161,12 @@
     "startedMessageText": "67517bceebe6088837aa2dab startedMessageText",
     "successMessageText": "67517bceebe6088837aa2dab successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67517c148266e90a41acd3a1": {
     "QuestName": "Taking Every Round Into Account - Part 3",
@@ -61699,7 +62429,12 @@
     "startedMessageText": "67517c148266e90a41acd3a1 startedMessageText",
     "successMessageText": "67517c148266e90a41acd3a1 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67517c5238cc9253f1b7eb0b": {
     "QuestName": "Taking Every Round Into Account - Part 4",
@@ -61962,7 +62697,12 @@
     "startedMessageText": "67517c5238cc9253f1b7eb0b startedMessageText",
     "successMessageText": "67517c5238cc9253f1b7eb0b successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67517c8c5c2a6190c8dae8a4": {
     "QuestName": "Taking Every Round Into Account - Part 5",
@@ -62253,7 +62993,12 @@
     "startedMessageText": "67517c8c5c2a6190c8dae8a4 startedMessageText",
     "successMessageText": "67517c8c5c2a6190c8dae8a4 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67517cf9b8bbd2f751142ef9": {
     "QuestName": "Taking Every Round Into Account - Part 6",
@@ -62534,7 +63279,12 @@
     "startedMessageText": "67517cf9b8bbd2f751142ef9 startedMessageText",
     "successMessageText": "67517cf9b8bbd2f751142ef9 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67548fb1d293a6e93d5184a4": {
     "QuestName": "Let The Hunt Begin",
@@ -62928,7 +63678,12 @@
     "startedMessageText": "67548fb1d293a6e93d5184a4 startedMessageText",
     "successMessageText": "67548fb1d293a6e93d5184a4 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67575b3e2bb2bac9605b12b4": {
     "QuestName": "Let The Hunt Begin - Woods",
@@ -63219,7 +63974,12 @@
     "startedMessageText": "67575b3e2bb2bac9605b12b4 startedMessageText",
     "successMessageText": "67575b3e2bb2bac9605b12b4 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Completion"
+    "type": "Completion",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67575d41beda83bf97d14f1c": {
     "QuestName": "Let The Hunt Begin - Shoreline",
@@ -63511,7 +64271,12 @@
     "startedMessageText": "67575d41beda83bf97d14f1c startedMessageText",
     "successMessageText": "67575d41beda83bf97d14f1c successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Completion"
+    "type": "Completion",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67575de81b1736276da6f0c3": {
     "QuestName": "Let The Hunt Begin - Interchange",
@@ -63832,7 +64597,12 @@
     "startedMessageText": "67575de81b1736276da6f0c3 startedMessageText",
     "successMessageText": "67575de81b1736276da6f0c3 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Completion"
+    "type": "Completion",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6757610a92876de49b91df94": {
     "QuestName": "Let The Hunt Begin - Customs",
@@ -64320,7 +65090,12 @@
     "startedMessageText": "6757610a92876de49b91df94 startedMessageText",
     "successMessageText": "6757610a92876de49b91df94 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Completion"
+    "type": "Completion",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6762516bfbdc2715070c1800": {
     "QuestName": "Bandit Hunt - Forest Navigator",
@@ -64686,7 +65461,12 @@
     "startedMessageText": "6762516bfbdc2715070c1800 startedMessageText",
     "successMessageText": "6762516bfbdc2715070c1800 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67624ce5ad9d2e9714bf6120": {
     "QuestName": "Bandit Hunt - Mad Scientist",
@@ -65147,7 +65927,12 @@
     "startedMessageText": "67624ce5ad9d2e9714bf6120 startedMessageText",
     "successMessageText": "67624ce5ad9d2e9714bf6120 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747c1e4c6f655f7863b727f": {
     "QuestName": "Bandit Hunt - Mall Maniac",
@@ -65713,7 +66498,12 @@
     "startedMessageText": "6747c1e4c6f655f7863b727f startedMessageText",
     "successMessageText": "6747c1e4c6f655f7863b727f successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6762543fbaa292049e4cea52": {
     "QuestName": "Bandit Hunt - Factory Maniac - Part 1",
@@ -66071,7 +66861,12 @@
     "startedMessageText": "6762543fbaa292049e4cea52 startedMessageText",
     "successMessageText": "6762543fbaa292049e4cea52 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6762566a03b27f2d68c35ddf": {
     "QuestName": "Bandit Hunt - Factory Maniac - Part 2",
@@ -66388,7 +67183,12 @@
     "startedMessageText": "6762566a03b27f2d68c35ddf startedMessageText",
     "successMessageText": "6762566a03b27f2d68c35ddf successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6757627e2e0ce3039da399f0": {
     "QuestName": "Bandit Hunt - Deal To Make - Part 1",
@@ -66968,7 +67768,12 @@
     "startedMessageText": "6757627e2e0ce3039da399f0 startedMessageText",
     "successMessageText": "6757627e2e0ce3039da399f0 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6762474161ffeb3c022b9b69": {
     "QuestName": "Bandit Hunt - Deal To Make - Part 2",
@@ -67366,7 +68171,12 @@
     "startedMessageText": "6762474161ffeb3c022b9b69 startedMessageText",
     "successMessageText": "6762474161ffeb3c022b9b69 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6762597817a433eeee2ef47a": {
     "QuestName": "Bandit Hunt - Cold Case - Part 1",
@@ -67787,7 +68597,12 @@
     "startedMessageText": "6762597817a433eeee2ef47a startedMessageText",
     "successMessageText": "6762597817a433eeee2ef47a successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67625a4c9ac37a06ed638698": {
     "QuestName": "Bandit Hunt - Cold Case - Part 2",
@@ -68125,7 +68940,12 @@
     "startedMessageText": "67625a4c9ac37a06ed638698 startedMessageText",
     "successMessageText": "67625a4c9ac37a06ed638698 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747c0991fa4b29ab5692551": {
     "QuestName": "Bandit Hunt - Imports",
@@ -68968,7 +69788,12 @@
     "startedMessageText": "6747c0991fa4b29ab5692551 startedMessageText",
     "successMessageText": "6747c0991fa4b29ab5692551 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6748842621601ad21fb2bcb9": {
     "QuestName": "Bandit Hunt - Eyes Everywhere",
@@ -69666,7 +70491,12 @@
     "startedMessageText": "6748842621601ad21fb2bcb9 startedMessageText",
     "successMessageText": "6748842621601ad21fb2bcb9 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "675184a3baf92aa021b4e0ad": {
     "QuestName": "Ideal For Someone With Taste - Part 1",
@@ -70419,7 +71249,12 @@
     "startedMessageText": "675184a3baf92aa021b4e0ad startedMessageText",
     "successMessageText": "675184a3baf92aa021b4e0ad successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67518cbcb6c904e276ea22cb": {
     "QuestName": "Ideal For Someone With Taste - Part 2",
@@ -71068,7 +71903,12 @@
     "startedMessageText": "67518cbcb6c904e276ea22cb startedMessageText",
     "successMessageText": "67518cbcb6c904e276ea22cb successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67519005bdabf0213250f1dd": {
     "QuestName": "Ideal For Someone With Taste - Part 3",
@@ -71730,7 +72570,12 @@
     "startedMessageText": "67519005bdabf0213250f1dd startedMessageText",
     "successMessageText": "67519005bdabf0213250f1dd successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "675192a9ccd06a5a07e78922": {
     "QuestName": "Ideal For Someone With Taste - Part 4",
@@ -72532,7 +73377,12 @@
     "startedMessageText": "675192a9ccd06a5a07e78922 startedMessageText",
     "successMessageText": "675192a9ccd06a5a07e78922 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67519b5f3de90180bd0768a4": {
     "QuestName": "Ideal For Someone With Taste - Part 5",
@@ -73241,7 +74091,12 @@
     "startedMessageText": "67519b5f3de90180bd0768a4 startedMessageText",
     "successMessageText": "67519b5f3de90180bd0768a4 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "675356e57d04aa9325c82e00": {
     "QuestName": "Ideal For Someone With Taste - Part 6",
@@ -74042,7 +74897,12 @@
     "startedMessageText": "675356e57d04aa9325c82e00 startedMessageText",
     "successMessageText": "675356e57d04aa9325c82e00 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "677eed2aa7eeba8a46e225c3": {
     "QuestName": "Ideal For Someone With Taste - Part 7",
@@ -74951,7 +75811,12 @@
     "startedMessageText": "677eed2aa7eeba8a46e225c3 startedMessageText",
     "successMessageText": "677eed2aa7eeba8a46e225c3 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6748874a2aed4c92ecf06204": {
     "QuestName": "Tarkov Cleaner - Factory",
@@ -75422,7 +76287,12 @@
     "startedMessageText": "6748874a2aed4c92ecf06204 startedMessageText",
     "successMessageText": "6748874a2aed4c92ecf06204 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6769d53dfeabb78a91b433e6": {
     "QuestName": "Tarkov Cleaner - Woods",
@@ -76205,7 +77075,12 @@
     "startedMessageText": "6769d53dfeabb78a91b433e6 startedMessageText",
     "successMessageText": "6769d53dfeabb78a91b433e6 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67488804fda8c7682f4273a9": {
     "QuestName": "Tarkov Cleaner - Shoreline",
@@ -76912,7 +77787,12 @@
     "startedMessageText": "67488804fda8c7682f4273a9 startedMessageText",
     "successMessageText": "67488804fda8c7682f4273a9 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674888b7cbd8479a005bda6e": {
     "QuestName": "Tarkov Cleaner - Customs",
@@ -77752,7 +78632,12 @@
     "startedMessageText": "674888b7cbd8479a005bda6e startedMessageText",
     "successMessageText": "674888b7cbd8479a005bda6e successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67488968207f0a42349fcf8b": {
     "QuestName": "Tarkov Cleaner - Reserve",
@@ -78350,7 +79235,12 @@
     "startedMessageText": "67488968207f0a42349fcf8b startedMessageText",
     "successMessageText": "67488968207f0a42349fcf8b successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67488a105a77b869ebd0a968": {
     "QuestName": "Tarkov Cleaner - Lighthouse",
@@ -78921,7 +79811,12 @@
     "startedMessageText": "67488a105a77b869ebd0a968 startedMessageText",
     "successMessageText": "67488a105a77b869ebd0a968 successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67488adc3a2ba4d17055213f": {
     "QuestName": "Tarkov Cleaner - The Lab",
@@ -79275,7 +80170,12 @@
     "startedMessageText": "67488adc3a2ba4d17055213f startedMessageText",
     "successMessageText": "67488adc3a2ba4d17055213f successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67488b377f95f5b5e21b605c": {
     "QuestName": "The Tarkov Cleaner",
@@ -80145,7 +81045,12 @@
     "startedMessageText": "67488b377f95f5b5e21b605c startedMessageText",
     "successMessageText": "67488b377f95f5b5e21b605c successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6750a04d753056276248642d": {
     "QuestName": "Quiet Days In Norvinsk",
@@ -81407,7 +82312,12 @@
     "startedMessageText": "6750a04d753056276248642d startedMessageText",
     "successMessageText": "6750a04d753056276248642d successMessageText",
     "traderId": "6747208ef022cbbfc65c41bf",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "679a16f9588df6cd38f9de8d": {
     "QuestName": "Another Clue",
@@ -81699,7 +82609,12 @@
     "startedMessageText": "679a16f9588df6cd38f9de8d startedMessageText",
     "successMessageText": "679a16f9588df6cd38f9de8d successMessageText",
     "traderId": "5a7c2eca46aef81a7ca2145d",
-    "type": "Discover"
+    "type": "Discover",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "679a79773bd9f77047d4bd35": {
     "QuestName": "Profit From A Fool's Mistake",
@@ -82094,7 +83009,12 @@
     "startedMessageText": "679a79773bd9f77047d4bd35 startedMessageText",
     "successMessageText": "679a79773bd9f77047d4bd35 successMessageText",
     "traderId": "5a7c2eca46aef81a7ca2145d",
-    "type": "Discover"
+    "type": "Discover",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747bb32e757b032df3aadda": {
     "QuestName": "Cooperation Is Important",
@@ -82368,7 +83288,12 @@
     "startedMessageText": "6747bb32e757b032df3aadda startedMessageText",
     "successMessageText": "6747bb32e757b032df3aadda successMessageText",
     "traderId": "5c0647fdd443bc2504c2d371",
-    "type": "Completion"
+    "type": "Completion",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747bb9ec325240ca382f8a9": {
     "QuestName": "Perfect Meal",
@@ -82808,7 +83733,12 @@
     "startedMessageText": "6747bb9ec325240ca382f8a9 startedMessageText",
     "successMessageText": "6747bb9ec325240ca382f8a9 successMessageText",
     "traderId": "5c0647fdd443bc2504c2d371",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67488057bb77d69317a82685": {
     "QuestName": "Area Under Construction",
@@ -83097,7 +84027,12 @@
     "startedMessageText": "67488057bb77d69317a82685 startedMessageText",
     "successMessageText": "67488057bb77d69317a82685 successMessageText",
     "traderId": "5c0647fdd443bc2504c2d371",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "677b7c879a8cf3681ecf1673": {
     "QuestName": "Fragile Shipment",
@@ -83621,7 +84556,12 @@
     "startedMessageText": "677b7c879a8cf3681ecf1673 startedMessageText",
     "successMessageText": "677b7c879a8cf3681ecf1673 successMessageText",
     "traderId": "5c0647fdd443bc2504c2d371",
-    "type": "Discover"
+    "type": "Discover",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "679b8cd58db1457bba527516": {
     "QuestName": "Clear Signs",
@@ -83980,7 +84920,12 @@
     "startedMessageText": "679b8cd58db1457bba527516 startedMessageText",
     "successMessageText": "679b8cd58db1457bba527516 successMessageText",
     "traderId": "5c0647fdd443bc2504c2d371",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747bcf89415880273ff7fa9": {
     "QuestName": "Well Connected",
@@ -84389,7 +85334,12 @@
     "startedMessageText": "6747bcf89415880273ff7fa9 startedMessageText",
     "successMessageText": "6747bcf89415880273ff7fa9 successMessageText",
     "traderId": "5ac3b934156ae10c4430e83c",
-    "type": "Completion"
+    "type": "Completion",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747bd8c191f49b33d3cd12f": {
     "QuestName": "Shopping Tour",
@@ -84846,7 +85796,12 @@
     "startedMessageText": "6747bd8c191f49b33d3cd12f startedMessageText",
     "successMessageText": "6747bd8c191f49b33d3cd12f successMessageText",
     "traderId": "5ac3b934156ae10c4430e83c",
-    "type": "Completion"
+    "type": "Completion",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747be063123032a27c0ff90": {
     "QuestName": "Razors",
@@ -85299,7 +86254,12 @@
     "startedMessageText": "6747be063123032a27c0ff90 startedMessageText",
     "successMessageText": "6747be063123032a27c0ff90 successMessageText",
     "traderId": "5ac3b934156ae10c4430e83c",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67975be9dd6554c393ad5183": {
     "QuestName": "Anonymous Lead",
@@ -85500,7 +86460,12 @@
     "startedMessageText": "67975be9dd6554c393ad5183 startedMessageText",
     "successMessageText": "67975be9dd6554c393ad5183 successMessageText",
     "traderId": "5935c25fb3acc3127c3d8cd9",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67975ca4361138b7d78ff0ce": {
     "QuestName": "One Way To Solve A Problem",
@@ -85726,7 +86691,12 @@
     "startedMessageText": "67975ca4361138b7d78ff0ce startedMessageText",
     "successMessageText": "67975ca4361138b7d78ff0ce successMessageText",
     "traderId": "5935c25fb3acc3127c3d8cd9",
-    "type": "Skill"
+    "type": "Skill",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67486d24c4944822ad6f8d57": {
     "QuestName": "Keeping The Peace",
@@ -86180,7 +87150,12 @@
     "startedMessageText": "67486d24c4944822ad6f8d57 startedMessageText",
     "successMessageText": "67486d24c4944822ad6f8d57 successMessageText",
     "traderId": "5935c25fb3acc3127c3d8cd9",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67486dda530589a4b6d0ea45": {
     "QuestName": "The Western Connection - Part 1",
@@ -86698,7 +87673,12 @@
     "startedMessageText": "67486dda530589a4b6d0ea45 startedMessageText",
     "successMessageText": "67486dda530589a4b6d0ea45 successMessageText",
     "traderId": "5935c25fb3acc3127c3d8cd9",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67486e6cca3b547b79d43af0": {
     "QuestName": "The Western Connection - Part 2",
@@ -87191,7 +88171,12 @@
     "startedMessageText": "67486e6cca3b547b79d43af0 startedMessageText",
     "successMessageText": "67486e6cca3b547b79d43af0 successMessageText",
     "traderId": "58330581ace78e27b8b10cee",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674870922e541c35bf1afc8e": {
     "QuestName": "The Western Connection - Part 3",
@@ -87468,7 +88453,12 @@
     "startedMessageText": "674870922e541c35bf1afc8e startedMessageText",
     "successMessageText": "674870922e541c35bf1afc8e successMessageText",
     "traderId": "5935c25fb3acc3127c3d8cd9",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6748711d9d84961ce225c6b7": {
     "QuestName": "The Western Connection - Part 4",
@@ -87937,7 +88927,12 @@
     "startedMessageText": "6748711d9d84961ce225c6b7 startedMessageText",
     "successMessageText": "6748711d9d84961ce225c6b7 successMessageText",
     "traderId": "58330581ace78e27b8b10cee",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6748719bf9f1a67b922d53f3": {
     "QuestName": "The Western Connection - Part 5",
@@ -88177,7 +89172,12 @@
     "startedMessageText": "6748719bf9f1a67b922d53f3 startedMessageText",
     "successMessageText": "6748719bf9f1a67b922d53f3 successMessageText",
     "traderId": "58330581ace78e27b8b10cee",
-    "type": "Exploration"
+    "type": "Exploration",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67487bd534005ee5fe84e59d": {
     "QuestName": "The Western Connection - Part 6",
@@ -88522,7 +89522,12 @@
     "startedMessageText": "67487bd534005ee5fe84e59d startedMessageText",
     "successMessageText": "67487bd534005ee5fe84e59d successMessageText",
     "traderId": "5935c25fb3acc3127c3d8cd9",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67487cf7172a34581da46f8c": {
     "QuestName": "The Western Connection - Part 7",
@@ -89109,7 +90114,12 @@
     "startedMessageText": "67487cf7172a34581da46f8c startedMessageText",
     "successMessageText": "67487cf7172a34581da46f8c successMessageText",
     "traderId": "5935c25fb3acc3127c3d8cd9",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67487d3a9466f36422ede295": {
     "QuestName": "Professional Weapon Tester - Part 1",
@@ -89269,7 +90279,12 @@
     "startedMessageText": "67487d3a9466f36422ede295 startedMessageText",
     "successMessageText": "67487d3a9466f36422ede295 successMessageText",
     "traderId": "5935c25fb3acc3127c3d8cd9",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67487d759f790d565629d605": {
     "QuestName": "Professional Weapon Tester - Part 2",
@@ -89463,7 +90478,12 @@
     "startedMessageText": "67487d759f790d565629d605 startedMessageText",
     "successMessageText": "67487d759f790d565629d605 successMessageText",
     "traderId": "5935c25fb3acc3127c3d8cd9",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67487dc889b8109c6f95d7f7": {
     "QuestName": "Professional Weapon Tester - Part 3",
@@ -89640,7 +90660,12 @@
     "startedMessageText": "67487dc889b8109c6f95d7f7 startedMessageText",
     "successMessageText": "67487dc889b8109c6f95d7f7 successMessageText",
     "traderId": "5935c25fb3acc3127c3d8cd9",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67487e1e0cccda4800c62658": {
     "QuestName": "Professional Weapon Tester - Part 4",
@@ -90022,7 +91047,12 @@
     "startedMessageText": "67487e1e0cccda4800c62658 startedMessageText",
     "successMessageText": "67487e1e0cccda4800c62658 successMessageText",
     "traderId": "5935c25fb3acc3127c3d8cd9",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67487e792e79477fa1472f8f": {
     "QuestName": "Professional Weapon Tester - Part 5",
@@ -90260,7 +91290,12 @@
     "startedMessageText": "67487e792e79477fa1472f8f startedMessageText",
     "successMessageText": "67487e792e79477fa1472f8f successMessageText",
     "traderId": "5935c25fb3acc3127c3d8cd9",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67487f06faadf7934dfd29e4": {
     "QuestName": "Professional Weapon Tester - Part 6",
@@ -90532,7 +91567,12 @@
     "startedMessageText": "67487f06faadf7934dfd29e4 startedMessageText",
     "successMessageText": "67487f06faadf7934dfd29e4 successMessageText",
     "traderId": "5935c25fb3acc3127c3d8cd9",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67487f5e679c16f0e95db438": {
     "QuestName": "Professional Weapon Tester - Part 7",
@@ -90890,7 +91930,12 @@
     "startedMessageText": "67487f5e679c16f0e95db438 startedMessageText",
     "successMessageText": "67487f5e679c16f0e95db438 successMessageText",
     "traderId": "5935c25fb3acc3127c3d8cd9",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67487fe101b59cd5f24454fb": {
     "QuestName": "Professional Weapon Tester - Part 8",
@@ -91159,7 +92204,12 @@
     "startedMessageText": "67487fe101b59cd5f24454fb startedMessageText",
     "successMessageText": "67487fe101b59cd5f24454fb successMessageText",
     "traderId": "5935c25fb3acc3127c3d8cd9",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67d81b374bfc36986e9e2839": {
     "QuestName": "Professional Weapon Tester - Part 9",
@@ -92404,7 +93454,12 @@
     "startedMessageText": "6747ba52be104f742964f8fa startedMessageText",
     "successMessageText": "6747ba52be104f742964f8fa successMessageText",
     "traderId": "58330581ace78e27b8b10cee",
-    "type": "Merchant"
+    "type": "Merchant",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747bae8e86c4403efa533a4": {
     "QuestName": "Limited Edition",
@@ -92773,7 +93828,12 @@
     "startedMessageText": "6747bae8e86c4403efa533a4 startedMessageText",
     "successMessageText": "6747bae8e86c4403efa533a4 successMessageText",
     "traderId": "58330581ace78e27b8b10cee",
-    "type": "PickUp"
+    "type": "PickUp",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "676ac738a2720c6b1da18fef": {
     "QuestName": "Smuggler's Run",
@@ -93021,7 +94081,12 @@
     "startedMessageText": "676ac738a2720c6b1da18fef startedMessageText",
     "successMessageText": "676ac738a2720c6b1da18fef successMessageText",
     "traderId": "579dc571d53a0658a154fbec",
-    "type": "Discover"
+    "type": "Discover",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "676af80852ad1f5baf0e8d95": {
     "QuestName": "Absolutely Legal Operation",
@@ -93303,7 +94368,12 @@
     "startedMessageText": "676af80852ad1f5baf0e8d95 startedMessageText",
     "successMessageText": "676af80852ad1f5baf0e8d95 successMessageText",
     "traderId": "579dc571d53a0658a154fbec",
-    "type": "Discover"
+    "type": "Discover",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "676afb0dd0634cb6c93d83c7": {
     "QuestName": "Adapting To Bandits - Part 1",
@@ -93643,7 +94713,12 @@
     "startedMessageText": "676afb0dd0634cb6c93d83c7 startedMessageText",
     "successMessageText": "676afb0dd0634cb6c93d83c7 successMessageText",
     "traderId": "579dc571d53a0658a154fbec",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "676afe70fdedf195aaaccf56": {
     "QuestName": "Adapting To Bandits - Part 2",
@@ -93936,7 +95011,12 @@
     "startedMessageText": "676afe70fdedf195aaaccf56 startedMessageText",
     "successMessageText": "676afe70fdedf195aaaccf56 successMessageText",
     "traderId": "579dc571d53a0658a154fbec",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747b9634c79e7f73963b99f": {
     "QuestName": "Land Full Of Shady People",
@@ -94404,7 +95484,12 @@
     "startedMessageText": "6747b9634c79e7f73963b99f startedMessageText",
     "successMessageText": "6747b9634c79e7f73963b99f successMessageText",
     "traderId": "579dc571d53a0658a154fbec",
-    "type": "Completion"
+    "type": "Completion",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747c298d1c2a3d2091dbe7d": {
     "QuestName": "Like In Old Times",
@@ -94840,7 +95925,12 @@
     "startedMessageText": "6747c298d1c2a3d2091dbe7d startedMessageText",
     "successMessageText": "6747c298d1c2a3d2091dbe7d successMessageText",
     "traderId": "54cb50c76803fa8b248b4571",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747c312165746c2dd1e19f2": {
     "QuestName": "Checkmate - Part 7",
@@ -95368,7 +96458,12 @@
     "startedMessageText": "6747c312165746c2dd1e19f2 startedMessageText",
     "successMessageText": "6747c312165746c2dd1e19f2 successMessageText",
     "traderId": "54cb50c76803fa8b248b4571",
-    "type": "Completion"
+    "type": "Completion",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747c36d4e805e1b7f6387b5": {
     "QuestName": "Checkmate - Part 8",
@@ -95900,7 +96995,12 @@
     "startedMessageText": "6747c36d4e805e1b7f6387b5 startedMessageText",
     "successMessageText": "6747c36d4e805e1b7f6387b5 successMessageText",
     "traderId": "54cb50c76803fa8b248b4571",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747c3ffc2b2062f1de93906": {
     "QuestName": "For The Motherland",
@@ -96369,7 +97469,12 @@
     "startedMessageText": "6747c3ffc2b2062f1de93906 startedMessageText",
     "successMessageText": "6747c3ffc2b2062f1de93906 successMessageText",
     "traderId": "54cb50c76803fa8b248b4571",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6747c4519384707fcc251844": {
     "QuestName": "Norvinsk Marksman",
@@ -96607,7 +97712,12 @@
     "startedMessageText": "6747c4519384707fcc251844 startedMessageText",
     "successMessageText": "6747c4519384707fcc251844 successMessageText",
     "traderId": "54cb50c76803fa8b248b4571",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67486b938b89470d9673a492": {
     "QuestName": "Urban Sniper",
@@ -97249,7 +98359,12 @@
     "startedMessageText": "67486b938b89470d9673a492 startedMessageText",
     "successMessageText": "67486b938b89470d9673a492 successMessageText",
     "traderId": "54cb50c76803fa8b248b4571",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67486c0582d1897605b403c5": {
     "QuestName": "Silence Of The Night",
@@ -97646,7 +98761,12 @@
     "startedMessageText": "67486c0582d1897605b403c5 startedMessageText",
     "successMessageText": "67486c0582d1897605b403c5 successMessageText",
     "traderId": "54cb50c76803fa8b248b4571",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67486c9270a59a1b50f7f3de": {
     "QuestName": "Tourist Season Is Ending",
@@ -98275,7 +99395,12 @@
     "startedMessageText": "67486c9270a59a1b50f7f3de startedMessageText",
     "successMessageText": "67486c9270a59a1b50f7f3de successMessageText",
     "traderId": "54cb50c76803fa8b248b4571",
-    "type": "Completion"
+    "type": "Completion",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6748672b895a36c99e880f36": {
     "QuestName": "Eastern Reliability - Part 1",
@@ -98435,7 +99560,12 @@
     "startedMessageText": "6748672b895a36c99e880f36 startedMessageText",
     "successMessageText": "6748672b895a36c99e880f36 successMessageText",
     "traderId": "54cb50c76803fa8b248b4571",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674867cce36d92b3c23ec4de": {
     "QuestName": "Eastern Reliability - Part 2",
@@ -98687,7 +99817,12 @@
     "startedMessageText": "674867cce36d92b3c23ec4de startedMessageText",
     "successMessageText": "674867cce36d92b3c23ec4de successMessageText",
     "traderId": "54cb50c76803fa8b248b4571",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67486879604d84c3e3e3ddd0": {
     "QuestName": "Eastern Reliability - Part 3",
@@ -98880,7 +100015,12 @@
     "startedMessageText": "67486879604d84c3e3e3ddd0 startedMessageText",
     "successMessageText": "67486879604d84c3e3e3ddd0 successMessageText",
     "traderId": "54cb50c76803fa8b248b4571",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6748690cb0fff3f2a5ba3d47": {
     "QuestName": "Eastern Reliability - Part 4",
@@ -99109,7 +100249,12 @@
     "startedMessageText": "6748690cb0fff3f2a5ba3d47 startedMessageText",
     "successMessageText": "6748690cb0fff3f2a5ba3d47 successMessageText",
     "traderId": "54cb50c76803fa8b248b4571",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "6748694525ed5b74088bbd08": {
     "QuestName": "Eastern Reliability - Part 5",
@@ -99322,7 +100467,12 @@
     "startedMessageText": "6748694525ed5b74088bbd08 startedMessageText",
     "successMessageText": "6748694525ed5b74088bbd08 successMessageText",
     "traderId": "54cb50c76803fa8b248b4571",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "674869c190ca5803d23b7ea5": {
     "QuestName": "Eastern Reliability - Part 6",
@@ -99675,7 +100825,12 @@
     "startedMessageText": "674869c190ca5803d23b7ea5 startedMessageText",
     "successMessageText": "674869c190ca5803d23b7ea5 successMessageText",
     "traderId": "54cb50c76803fa8b248b4571",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67486a44ec1dc8048f7cb2dc": {
     "QuestName": "Eastern Reliability - Part 7",
@@ -99947,7 +101102,12 @@
     "startedMessageText": "67486a44ec1dc8048f7cb2dc startedMessageText",
     "successMessageText": "67486a44ec1dc8048f7cb2dc successMessageText",
     "traderId": "54cb50c76803fa8b248b4571",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67486a921ef237f01abfd45f": {
     "QuestName": "Eastern Reliability - Part 8",
@@ -100216,7 +101376,12 @@
     "startedMessageText": "67486a921ef237f01abfd45f startedMessageText",
     "successMessageText": "67486a921ef237f01abfd45f successMessageText",
     "traderId": "54cb50c76803fa8b248b4571",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67486b07a069ed3f4df34b7d": {
     "QuestName": "Eastern Reliability - Part 9",
@@ -100481,7 +101646,12 @@
     "startedMessageText": "67486b07a069ed3f4df34b7d startedMessageText",
     "successMessageText": "67486b07a069ed3f4df34b7d successMessageText",
     "traderId": "54cb50c76803fa8b248b4571",
-    "type": "Elimination"
+    "type": "Elimination",
+    "status": 0,
+    "progressSource": "eft",
+    "rankingModes": [],
+    "gameModes": [],
+    "arenaLocations": []
   },
   "67d814b8a9bc0824cc494f15": {
     "QuestName": "Eastern Reliability - Part 10",
@@ -129412,8 +130582,7 @@
             "619bdeb986e01e16f839a99e"
           ],
           "value": 1,
-          "visibilityConditions":
-          [
+          "visibilityConditions": [
             {
               "conditionType": "CompleteCondition",
               "id": "68c43d62efdb70e45eeb909f",

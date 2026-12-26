@@ -8,12 +8,12 @@ public record ModMetadata : IModMetadata
     public string Name { get; init; } = "Lotus";
     public string Author { get; init; } = "LunnayalunaLotus";
     public List<string>? Contributors { get; init; } = ["LycorisOni"];
-    public SemanticVersioning.Version Version { get; init; } = new("1.8.1");
-    public SemanticVersioning.Range SptVersion { get; init; } = new("~4.1.6");
+    public SemanticVersioning.Version Version { get; init; } = new("2.0.0");
+    public SemanticVersioning.Range SptVersion { get; init; } = new("~5.0.0");
     public List<string>? Incompatibilities { get; init; } = null;
     public Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; } = new()
     {
-        { "com.wtt.commonlib", new SemanticVersioning.Range("~3.0.6") }
+        { "com.wtt.commonlib", new SemanticVersioning.Range("~4.0.0") }
     };
     public string? Url { get; init; } = null;
     public string? License { get; init; } = "MIT";
