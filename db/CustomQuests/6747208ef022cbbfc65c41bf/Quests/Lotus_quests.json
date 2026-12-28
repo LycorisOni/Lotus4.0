@@ -1203,7 +1203,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_interchange_goshan_food_plant"
+          "zoneIds": [
+            "lotus_interchange_goshan_food_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -2034,7 +2036,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_groundzero_fueltruck_plant"
+          "zoneIds": [
+            "lotus_groundzero_fueltruck_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -4676,7 +4680,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_factory_ural_1_plant"
+          "zoneIds": [
+            "lotus_factory_ural_1_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -4717,7 +4723,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_factory_ural_2_plant"
+          "zoneIds": [
+            "lotus_factory_ural_2_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -8400,7 +8408,9 @@
               "target": "67eff8e5fc9e1d488a725127"
             }
           ],
-          "zoneId": "lotus_woods_tg_cargo_truck_plant"
+          "zoneIds": [
+            "lotus_woods_tg_cargo_truck_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -8426,7 +8436,9 @@
               "target": "67eff8e5fc9e1d488a725127"
             }
           ],
-          "zoneId": "lotus_woods_tg_cargo_outside_plant_north"
+          "zoneIds": [
+            "lotus_woods_tg_cargo_outside_plant_north"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -8452,7 +8464,9 @@
               "target": "67eff8e5fc9e1d488a725127"
             }
           ],
-          "zoneId": "lotus_woods_tg_cargo_outside_plant_east"
+          "zoneIds": [
+            "lotus_woods_tg_cargo_outside_plant_east"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -8478,7 +8492,9 @@
               "target": "67eff8e5fc9e1d488a725127"
             }
           ],
-          "zoneId": "lotus_woods_tg_cargo_outside_plant_south"
+          "zoneIds": [
+            "lotus_woods_tg_cargo_outside_plant_south"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -8504,7 +8520,9 @@
               "target": "67eff8e5fc9e1d488a725127"
             }
           ],
-          "zoneId": "lotus_woods_tg_cargo_outside_plant_west"
+          "zoneIds": [
+            "lotus_woods_tg_cargo_outside_plant_west"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -10779,7 +10797,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_hermetic_switch_plant"
+          "zoneIds": [
+            "lotus_reserve_hermetic_switch_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -10820,7 +10840,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_d2_switch_plant"
+          "zoneIds": [
+            "lotus_reserve_d2_switch_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -10861,7 +10883,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_d2_door_plant"
+          "zoneIds": [
+            "lotus_reserve_d2_door_plant"
+          ]
         }
       ],
       "AvailableForStart": [
@@ -11092,7 +11116,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_trainyard_hmg_plant"
+          "zoneIds": [
+            "lotus_reserve_trainyard_hmg_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -11133,7 +11159,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_blackbishoproof_hmg_plant"
+          "zoneIds": [
+            "lotus_reserve_blackbishoproof_hmg_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -11174,7 +11202,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_blackbishop_hmg_plant"
+          "zoneIds": [
+            "lotus_reserve_blackbishop_hmg_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -11215,7 +11245,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_dome_hmg_plant"
+          "zoneIds": [
+            "lotus_reserve_dome_hmg_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -11256,7 +11288,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_dome_ags_plant"
+          "zoneIds": [
+            "lotus_reserve_dome_ags_plant"
+          ]
         }
       ],
       "AvailableForStart": [
@@ -11624,7 +11658,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_mi26_plant"
+          "zoneIds": [
+            "lotus_reserve_mi26_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -11639,7 +11675,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_blackbishop_cam_plant"
+          "zoneIds": [
+            "lotus_reserve_blackbishop_cam_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -11654,7 +11692,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_blackpawn_cam_plant"
+          "zoneIds": [
+            "lotus_reserve_blackpawn_cam_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -11669,7 +11709,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_whitepawn_cam_plant"
+          "zoneIds": [
+            "lotus_reserve_whitepawn_cam_plant"
+          ]
         }
       ],
       "AvailableForStart": [
@@ -12053,7 +12095,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_dome_plant"
+          "zoneIds": [
+            "lotus_reserve_dome_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -12068,7 +12112,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_dome_plant"
+          "zoneIds": [
+            "lotus_reserve_dome_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -13591,7 +13637,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_groundzero_miraave_extract_plant"
+          "zoneIds": [
+            "lotus_groundzero_miraave_extract_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -13632,7 +13680,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_groundzero_miraave_mines_plant"
+          "zoneIds": [
+            "lotus_groundzero_miraave_mines_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -13673,7 +13723,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_groundzero_taxi_extract_plant"
+          "zoneIds": [
+            "lotus_groundzero_taxi_extract_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -13714,7 +13766,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_groundzero_nakatani_snipers_plant"
+          "zoneIds": [
+            "lotus_groundzero_nakatani_snipers_plant"
+          ]
         }
       ],
       "AvailableForStart": [
@@ -14621,7 +14675,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_groundzero_black_smv_nakatani_plant"
+          "zoneIds": [
+            "lotus_groundzero_black_smv_nakatani_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -14662,7 +14718,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_groundzero_black_smv_merin_plant"
+          "zoneIds": [
+            "lotus_groundzero_black_smv_merin_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -14703,7 +14761,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_groundzero_black_smv_center_plant"
+          "zoneIds": [
+            "lotus_groundzero_black_smv_center_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -15913,7 +15973,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_customs_greenscreen_plant"
+          "zoneIds": [
+            "lotus_customs_greenscreen_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -15928,7 +15990,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_greenscreenroom_door_plant"
+          "zoneIds": [
+            "lotus_greenscreenroom_door_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -15950,7 +16014,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_greenscreenroom_door_plant"
+          "zoneIds": [
+            "lotus_greenscreenroom_door_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -16996,7 +17062,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_stryker_1_plant"
+          "zoneIds": [
+            "lotus_woods_stryker_1_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -17037,7 +17105,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_stryker_2_plant"
+          "zoneIds": [
+            "lotus_woods_stryker_2_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -17078,7 +17148,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_t90_plant"
+          "zoneIds": [
+            "lotus_woods_t90_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -17119,7 +17191,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_t90ruafgate_plant"
+          "zoneIds": [
+            "lotus_woods_t90ruafgate_plant"
+          ]
         }
       ],
       "AvailableForStart": [
@@ -17953,7 +18027,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_groundzero_terragroup_truck_plant"
+          "zoneIds": [
+            "lotus_groundzero_terragroup_truck_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -18945,7 +19021,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_labs_hangargate_plant"
+          "zoneIds": [
+            "lotus_labs_hangargate_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -18991,7 +19069,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_labs_parkgate_plant"
+          "zoneIds": [
+            "lotus_labs_parkgate_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -19037,7 +19117,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_labs_blackroom_outside_plant"
+          "zoneIds": [
+            "lotus_labs_blackroom_outside_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -19083,7 +19165,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_labs_weaponroom_plant"
+          "zoneIds": [
+            "lotus_labs_weaponroom_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -19129,7 +19213,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_labs_adminroom_plant"
+          "zoneIds": [
+            "lotus_labs_adminroom_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -20611,7 +20697,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_lighthouse_islandbridge_plant"
+          "zoneIds": [
+            "lotus_lighthouse_islandbridge_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -23310,7 +23398,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_factory_mechanic_hideout_plant"
+          "zoneIds": [
+            "lotus_factory_mechanic_hideout_plant"
+          ]
         }
       ],
       "AvailableForStart": [
@@ -24918,7 +25008,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_shoreline_sanitar_office_plant"
+          "zoneIds": [
+            "lotus_shoreline_sanitar_office_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -24939,7 +25031,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_shoreline_sanitar_office_plant"
+          "zoneIds": [
+            "lotus_shoreline_sanitar_office_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -24963,7 +25057,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_shoreline_sanitar_office_plant"
+          "zoneIds": [
+            "lotus_shoreline_sanitar_office_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -24984,7 +25080,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_shoreline_sanitar_office_plant"
+          "zoneIds": [
+            "lotus_shoreline_sanitar_office_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -25661,7 +25759,9 @@
               "target": "67967d05afe9aadd1ba7d77a"
             }
           ],
-          "zoneId": "lotus_labs_sanitar_laptop_plant"
+          "zoneIds": [
+            "lotus_labs_sanitar_laptop_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -26275,7 +26375,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_lighthouse_island_towertop_plant"
+          "zoneIds": [
+            "lotus_lighthouse_island_towertop_plant"
+          ]
         },
         {
           "conditionType": "PlaceBeacon",
@@ -26290,7 +26392,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_lighthouse_island_radarstationtop_plant"
+          "zoneIds": [
+            "lotus_lighthouse_island_radarstationtop_plant"
+          ]
         },
         {
           "conditionType": "PlaceBeacon",
@@ -26305,7 +26409,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_lighthouse_island_pier_plant"
+          "zoneIds": [
+            "lotus_lighthouse_island_pier_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -33036,7 +33142,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_sawmillsafeshack_plant"
+          "zoneIds": [
+            "lotus_woods_sawmillsafeshack_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -33051,7 +33159,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_sawmillsafeshack_plant"
+          "zoneIds": [
+            "lotus_woods_sawmillsafeshack_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -33092,7 +33202,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_sawmillkeycardshack_plant"
+          "zoneIds": [
+            "lotus_woods_sawmillkeycardshack_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -33107,7 +33219,9 @@
           ],
           "value": 3,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_sawmillkeycardshack_plant"
+          "zoneIds": [
+            "lotus_woods_sawmillkeycardshack_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -49688,7 +49802,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_labs_sanitaroffice_outside_plant"
+          "zoneIds": [
+            "lotus_labs_sanitaroffice_outside_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -63738,7 +63854,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_shturmanstash_plant"
+          "zoneIds": [
+            "lotus_woods_shturmanstash_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -63765,7 +63883,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_shturmanstash_plant"
+          "zoneIds": [
+            "lotus_woods_shturmanstash_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -64034,7 +64154,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_shoreline_sanitarroom_plant"
+          "zoneIds": [
+            "lotus_shoreline_sanitarroom_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -64061,7 +64183,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_shoreline_sanitarroom_plant"
+          "zoneIds": [
+            "lotus_shoreline_sanitarroom_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -64331,7 +64455,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_interchange_saferoom_outside_plant"
+          "zoneIds": [
+            "lotus_interchange_saferoom_outside_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -64358,7 +64484,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_interchange_saferoom_outside_plant"
+          "zoneIds": [
+            "lotus_interchange_saferoom_outside_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -64657,7 +64785,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_customs_dorm2_stairs_plant"
+          "zoneIds": [
+            "lotus_customs_dorm2_stairs_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -64684,7 +64814,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_customs_dorm2_stairs_plant"
+          "zoneIds": [
+            "lotus_customs_dorm2_stairs_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -64730,7 +64862,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_customs_dorm3_stairs_plant"
+          "zoneIds": [
+            "lotus_customs_dorm3_stairs_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -64757,7 +64891,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_customs_dorm3_stairs_plant"
+          "zoneIds": [
+            "lotus_customs_dorm3_stairs_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -70819,7 +70955,9 @@
               "target": "675184fd558ae581384a511c"
             }
           ],
-          "zoneId": "case_extraction"
+          "zoneIds": [
+            "case_extraction"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -71364,7 +71502,9 @@
               "target": "67518d7d433c688fdcb5cc17"
             }
           ],
-          "zoneId": "lotus_woods_useccamp_tent_plant"
+          "zoneIds": [
+            "lotus_woods_useccamp_tent_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -71390,7 +71530,9 @@
               "target": "67518d7d433c688fdcb5cc17"
             }
           ],
-          "zoneId": "lotus_woods_useccamp_tent_plant"
+          "zoneIds": [
+            "lotus_woods_useccamp_tent_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -72111,7 +72253,9 @@
               "target": "67519170878bf4da86e5f1ad"
             }
           ],
-          "zoneId": "lotus_customs_crackhouse_office_plant"
+          "zoneIds": [
+            "lotus_customs_crackhouse_office_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -72756,7 +72900,9 @@
               "target": "6751935b76c8d4291434a63d"
             }
           ],
-          "zoneId": "lotus_interchange_powersubstationcabin_plant"
+          "zoneIds": [
+            "lotus_interchange_powersubstationcabin_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -73536,7 +73682,9 @@
               "target": "68efd0732bb6f85a74b90b26"
             }
           ],
-          "zoneId": "lotus_reserve_rb_ak_plant"
+          "zoneIds": [
+            "lotus_reserve_rb_ak_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -74329,7 +74477,9 @@
               "target": "675358be5bfc93cf76839ef5"
             }
           ],
-          "zoneId": "lotus_labs_bluebmw_trunk_1_plant"
+          "zoneIds": [
+            "lotus_labs_bluebmw_trunk_1_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -74365,7 +74515,9 @@
               "target": "675358be5bfc93cf76839ef5"
             }
           ],
-          "zoneId": "lotus_labs_bluebmw_trunk_2_plant"
+          "zoneIds": [
+            "lotus_labs_bluebmw_trunk_2_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -75275,7 +75427,9 @@
               "target": "677ef119c67c7c2533372224"
             }
           ],
-          "zoneId": "lotus_groundzero_underground_utility_inside_plant"
+          "zoneIds": [
+            "lotus_groundzero_underground_utility_inside_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -82346,7 +82500,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_factory_camera_plant"
+          "zoneIds": [
+            "lotus_factory_camera_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -82394,7 +82550,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_labs_mechanic_server_plant"
+          "zoneIds": [
+            "lotus_labs_mechanic_server_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -82666,7 +82824,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_groundzero_suv_1_plant"
+          "zoneIds": [
+            "lotus_groundzero_suv_1_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -82709,7 +82869,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_groundzero_suv_2_plant"
+          "zoneIds": [
+            "lotus_groundzero_suv_2_plant"
+          ]
         },
         {
           "conditionType": "FindItem",
@@ -83038,7 +83200,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "meh_45_radio_area_mark_4"
+          "zoneIds": [
+            "meh_45_radio_area_mark_4"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -83053,7 +83217,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_zb016_plant"
+          "zoneIds": [
+            "lotus_woods_zb016_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -84156,7 +84322,9 @@
               "target": "677b7c7726a3d915230f3797"
             }
           ],
-          "zoneId": "lotus_interchange_burgerspot_kitchen_plant"
+          "zoneIds": [
+            "lotus_interchange_burgerspot_kitchen_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -84975,7 +85143,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_interchange_emercom_plant"
+          "zoneIds": [
+            "lotus_interchange_emercom_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -85016,7 +85186,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_interchange_railwayexfil_plant"
+          "zoneIds": [
+            "lotus_interchange_railwayexfil_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -85389,7 +85561,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_interchange_kibahallway_plant"
+          "zoneIds": [
+            "lotus_interchange_kibahallway_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -85430,7 +85604,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_interchange_toiletswitch_plant"
+          "zoneIds": [
+            "lotus_interchange_toiletswitch_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -88982,7 +89158,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_interchange_north_billboard_top"
+          "zoneIds": [
+            "lotus_interchange_north_billboard_top"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -89023,7 +89201,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_interchange_south_billboard_top"
+          "zoneIds": [
+            "lotus_interchange_south_billboard_top"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -89551,7 +89731,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_shoreline_resort_west_104"
+          "zoneIds": [
+            "lotus_shoreline_resort_west_104"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -89566,7 +89748,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_shoreline_resort_west_218"
+          "zoneIds": [
+            "lotus_shoreline_resort_west_218"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -89581,7 +89765,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_shoreline_resort_west_325"
+          "zoneIds": [
+            "lotus_shoreline_resort_west_325"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -89596,7 +89782,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_shoreline_resort_east_107"
+          "zoneIds": [
+            "lotus_shoreline_resort_east_107"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -89611,7 +89799,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_shoreline_resort_east_108"
+          "zoneIds": [
+            "lotus_shoreline_resort_east_108"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -89626,7 +89816,9 @@
           ],
           "value": 3,
           "visibilityConditions": [],
-          "zoneId": "lotus_shoreline_resort_east_306"
+          "zoneIds": [
+            "lotus_shoreline_resort_east_306"
+          ]
         }
       ],
       "AvailableForStart": [
@@ -93888,7 +94080,9 @@
           ],
           "value": 3,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_deadmansplace_plant"
+          "zoneIds": [
+            "lotus_woods_deadmansplace_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -93908,7 +94102,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_deadmansplace_plant"
+          "zoneIds": [
+            "lotus_woods_deadmansplace_plant"
+          ]
         }
       ],
       "AvailableForStart": [
@@ -94141,7 +94337,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_plane_plant"
+          "zoneIds": [
+            "lotus_woods_plane_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -94162,7 +94360,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_plane_plant"
+          "zoneIds": [
+            "lotus_woods_plane_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -94184,7 +94384,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_plane_plant"
+          "zoneIds": [
+            "lotus_woods_plane_plant"
+          ]
         }
       ],
       "AvailableForStart": [
@@ -95134,7 +95336,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_interchange_container1_plant"
+          "zoneIds": [
+            "lotus_interchange_container1_plant"
+          ]
         }
       ],
       "AvailableForStart": [
@@ -96035,7 +96239,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_bunkerhermeticdoor_plant"
+          "zoneIds": [
+            "lotus_reserve_bunkerhermeticdoor_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -103372,7 +103578,9 @@
               "target": "67e9776253cfaf3e0efbf8ca"
             }
           ],
-          "zoneId": "lotus_customs_oldgas_inside_plant"
+          "zoneIds": [
+            "lotus_customs_oldgas_inside_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -104273,7 +104481,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_shoreline_yellow_bus_plant"
+          "zoneIds": [
+            "lotus_shoreline_yellow_bus_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -104293,7 +104503,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "place_peacemaker_008_2_N1"
+          "zoneIds": [
+            "place_peacemaker_008_2_N1"
+          ]
         }
       ],
       "AvailableForStart": [
@@ -116991,7 +117203,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_tg_cargo_truck_plant"
+          "zoneIds": [
+            "lotus_woods_tg_cargo_truck_plant"
+          ]
         }
       ],
       "AvailableForStart": [
@@ -117173,7 +117387,9 @@
               "target": "682a39f9ee8a8ea47e5c0b24"
             }
           ],
-          "zoneId": "lotus_groundzero_terragroup_pickup_plant"
+          "zoneIds": [
+            "lotus_groundzero_terragroup_pickup_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -117535,7 +117751,9 @@
               "target": "68ab6421a8dae94942e96bcd"
             }
           ],
-          "zoneId": "lotus_groundzero_tarbank_laptop_plant"
+          "zoneIds": [
+            "lotus_groundzero_tarbank_laptop_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -117969,7 +118187,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_customs_warehouse4_tg_cargo_stairs_plant"
+          "zoneIds": [
+            "lotus_customs_warehouse4_tg_cargo_stairs_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -118012,7 +118232,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_customs_warehouse4_tg_cargo_container_plant"
+          "zoneIds": [
+            "lotus_customs_warehouse4_tg_cargo_container_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -118168,7 +118390,9 @@
               "target": "68ac5c3ace4cbe269ec9302d"
             }
           ],
-          "zoneId": "lotus_customs_boiler_building_pc_plant"
+          "zoneIds": [
+            "lotus_customs_boiler_building_pc_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -119399,7 +119623,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_labs_main_elevator_plant"
+          "zoneIds": [
+            "lotus_labs_main_elevator_plant"
+          ]
         },
         {
           "conditionType": "PlaceBeacon",
@@ -119414,7 +119640,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_labs_med_elevator_plant"
+          "zoneIds": [
+            "lotus_labs_med_elevator_plant"
+          ]
         },
         {
           "conditionType": "PlaceBeacon",
@@ -119429,7 +119657,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_labs_cargo_elevator_plant"
+          "zoneIds": [
+            "lotus_labs_cargo_elevator_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -119739,7 +119969,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_labs_ref_server_plant"
+          "zoneIds": [
+            "lotus_labs_ref_server_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -120844,7 +121076,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_interchange_container1_plant"
+          "zoneIds": [
+            "lotus_interchange_container1_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -120866,7 +121100,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_interchange_container1_plant"
+          "zoneIds": [
+            "lotus_interchange_container1_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -123570,7 +123806,9 @@
               "target": "68b07bf850952f2d9e9b0ea7"
             }
           ],
-          "zoneId": "lotus_reserve_blue_van_plant"
+          "zoneIds": [
+            "lotus_reserve_blue_van_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -124066,7 +124304,9 @@
               "target": "68b081ff3bd9c65e25034bb1"
             }
           ],
-          "zoneId": "lotus_reserve_flak_tank_1_plant"
+          "zoneIds": [
+            "lotus_reserve_flak_tank_1_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -124113,7 +124353,9 @@
               "target": "68b08211c424a9eeb1cd225d"
             }
           ],
-          "zoneId": "lotus_reserve_flak_tank_2_plant"
+          "zoneIds": [
+            "lotus_reserve_flak_tank_2_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -124160,7 +124402,9 @@
               "target": "68b08228e7a4ef8a6ba2bbea"
             }
           ],
-          "zoneId": "lotus_reserve_flak_tank_3_plant"
+          "zoneIds": [
+            "lotus_reserve_flak_tank_3_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -124207,7 +124451,9 @@
               "target": "68b082497c305e8c1a5b56e1"
             }
           ],
-          "zoneId": "lotus_reserve_flak_tank_4_plant"
+          "zoneIds": [
+            "lotus_reserve_flak_tank_4_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -124254,7 +124500,9 @@
               "target": "68b0825dfcbaaf9d81481ba2"
             }
           ],
-          "zoneId": "lotus_reserve_flak_tank_5_plant"
+          "zoneIds": [
+            "lotus_reserve_flak_tank_5_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -124301,7 +124549,9 @@
               "target": "68b0827382e181c9307a9a22"
             }
           ],
-          "zoneId": "lotus_reserve_flak_tank_6_plant"
+          "zoneIds": [
+            "lotus_reserve_flak_tank_6_plant"
+          ]
         }
       ],
       "AvailableForStart": [
@@ -126782,7 +127032,9 @@
               "target": "68c0c3819b9ca8bdde0d2506"
             }
           ],
-          "zoneId": "lotus_woods_outskirts_shack_inside_plant"
+          "zoneIds": [
+            "lotus_woods_outskirts_shack_inside_plant"
+          ]
         }
       ],
       "AvailableForStart": [
@@ -128321,7 +128573,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "place_THX_15"
+          "zoneIds": [
+            "place_THX_15"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -128341,7 +128595,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_shoreline_pier_kitchen"
+          "zoneIds": [
+            "lotus_shoreline_pier_kitchen"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -128361,7 +128617,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_customs_blockpost_plant"
+          "zoneIds": [
+            "lotus_customs_blockpost_plant"
+          ]
         }
       ],
       "AvailableForStart": [
@@ -129644,7 +129902,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_shoreline_kpp_watchtower_plant"
+          "zoneIds": [
+            "lotus_shoreline_kpp_watchtower_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -129714,7 +129974,9 @@
               "target": "68c43274a11e86f0f6f7de6b"
             }
           ],
-          "zoneId": "gazel"
+          "zoneIds": [
+            "gazel"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -132315,7 +132577,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_customs_warehouse4_basement_stash"
+          "zoneIds": [
+            "lotus_customs_warehouse4_basement_stash"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -132343,7 +132607,9 @@
           ],
           "value": 6,
           "visibilityConditions": [],
-          "zoneId": "lotus_customs_warehouse4_basement_stash"
+          "zoneIds": [
+            "lotus_customs_warehouse4_basement_stash"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -132363,7 +132629,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_customs_crackhouse_van_stash"
+          "zoneIds": [
+            "lotus_customs_crackhouse_van_stash"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -132403,7 +132671,9 @@
           ],
           "value": 4,
           "visibilityConditions": [],
-          "zoneId": "lotus_customs_crackhouse_van_stash"
+          "zoneIds": [
+            "lotus_customs_crackhouse_van_stash"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -132423,7 +132693,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_customs_tarcone_office_stash"
+          "zoneIds": [
+            "lotus_customs_tarcone_office_stash"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -132444,7 +132716,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_customs_tarcone_office_stash"
+          "zoneIds": [
+            "lotus_customs_tarcone_office_stash"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -132464,7 +132738,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_customs_tarcone_office_stash"
+          "zoneIds": [
+            "lotus_customs_tarcone_office_stash"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -132485,7 +132761,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_rb_ak_plant"
+          "zoneIds": [
+            "lotus_reserve_rb_ak_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -132505,7 +132783,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_rb_ak_plant"
+          "zoneIds": [
+            "lotus_reserve_rb_ak_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -132533,7 +132813,9 @@
           ],
           "value": 10,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_rb_ak_plant"
+          "zoneIds": [
+            "lotus_reserve_rb_ak_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -132553,7 +132835,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_gasstation_stash"
+          "zoneIds": [
+            "lotus_reserve_gasstation_stash"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -132573,7 +132857,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_gasstation_stash"
+          "zoneIds": [
+            "lotus_reserve_gasstation_stash"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -132593,7 +132879,9 @@
           ],
           "value": 2,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_gasstation_stash"
+          "zoneIds": [
+            "lotus_reserve_gasstation_stash"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -132613,7 +132901,9 @@
           ],
           "value": 3,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_gasstation_stash"
+          "zoneIds": [
+            "lotus_reserve_gasstation_stash"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -132633,7 +132923,9 @@
           ],
           "value": 3,
           "visibilityConditions": [],
-          "zoneId": "lotus_reserve_gasstation_stash"
+          "zoneIds": [
+            "lotus_reserve_gasstation_stash"
+          ]
         }
       ],
       "AvailableForStart": [
@@ -134927,7 +135219,9 @@
               "target": "686514922d4fcfd0022c8050"
             }
           ],
-          "zoneId": "lotus_customs_chair_plant"
+          "zoneIds": [
+            "lotus_customs_chair_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -135096,7 +135390,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_btr_depot_entrance_plant"
+          "zoneIds": [
+            "lotus_woods_btr_depot_entrance_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -135149,7 +135445,9 @@
               "target": "68665b2a52d3292505e918fc"
             }
           ],
-          "zoneId": "lotus_woods_btrdriver_base_utyos_plant"
+          "zoneIds": [
+            "lotus_woods_btrdriver_base_utyos_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -135481,7 +135779,9 @@
               "target": "68a9de8d8f46ea1d58684d63"
             }
           ],
-          "zoneId": "lotus_reserve_white_bishop_2ndfloor_utyos_plant"
+          "zoneIds": [
+            "lotus_reserve_white_bishop_2ndfloor_utyos_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -135749,7 +136049,9 @@
               "target": "68aa0847fedade3c592a00a7"
             }
           ],
-          "zoneId": "lotus_lighthouse_nordcheckpoint_box_plant"
+          "zoneIds": [
+            "lotus_lighthouse_nordcheckpoint_box_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -135980,7 +136282,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_barrels_shatun_plant"
+          "zoneIds": [
+            "lotus_woods_barrels_shatun_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -136051,7 +136355,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_woods_barrels_bunker_plant"
+          "zoneIds": [
+            "lotus_woods_barrels_bunker_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -136525,7 +136831,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_groundzero_tarbank_atm_plant"
+          "zoneIds": [
+            "lotus_groundzero_tarbank_atm_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -136568,7 +136876,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_groundzero_tarbank_usec_stash_plant"
+          "zoneIds": [
+            "lotus_groundzero_tarbank_usec_stash_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -136868,7 +137178,9 @@
               "target": "68b856adea212a30044833f7"
             }
           ],
-          "zoneId": "lotus_groundzero_tarbank_workbench_plant"
+          "zoneIds": [
+            "lotus_groundzero_tarbank_workbench_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -136895,7 +137207,9 @@
               "target": "68b856adea212a30044833f7"
             }
           ],
-          "zoneId": "lotus_groundzero_tarbank_workbench_plant"
+          "zoneIds": [
+            "lotus_groundzero_tarbank_workbench_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -137258,7 +137572,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_groundzero_skyside_lobby_tg_books_plant"
+          "zoneIds": [
+            "lotus_groundzero_skyside_lobby_tg_books_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -138736,7 +139052,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_lighthouse_chalet_un_tigr_plant"
+          "zoneIds": [
+            "lotus_lighthouse_chalet_un_tigr_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -138918,7 +139236,9 @@
               "target": "68c07ffdf3e617d92266873b"
             }
           ],
-          "zoneId": "lotus_lighthouse_trainyard_chemicals_1_plant"
+          "zoneIds": [
+            "lotus_lighthouse_trainyard_chemicals_1_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -138983,7 +139303,9 @@
               "target": "68c07ffdf3e617d92266873b"
             }
           ],
-          "zoneId": "lotus_lighthouse_trainyard_chemicals_2_plant"
+          "zoneIds": [
+            "lotus_lighthouse_trainyard_chemicals_2_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
@@ -139196,7 +139518,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_lighthourse_commandant_office_plant"
+          "zoneIds": [
+            "lotus_lighthourse_commandant_office_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -139216,7 +139540,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_lighthourse_conference_room_plant"
+          "zoneIds": [
+            "lotus_lighthourse_conference_room_plant"
+          ]
         },
         {
           "conditionType": "LeaveItemAtLocation",
@@ -139236,7 +139562,9 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "lotus_lighthouse_island_markedroom_plant"
+          "zoneIds": [
+            "lotus_lighthouse_island_markedroom_plant"
+          ]
         },
         {
           "completeInSeconds": 0,
