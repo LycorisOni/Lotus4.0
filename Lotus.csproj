@@ -10,7 +10,7 @@
         <!-- The two lines below will set the output path for the binaries -->
         <OutputPath>bin\$(Configuration)\$(ProjectName)\$(AssemblyName)\</OutputPath>
         <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
-		<TarkovDir>E:\EscapeFromTarkov\</TarkovDir>
+		<TarkovDir>E:\EFT_1_3_5_1\</TarkovDir>
     </PropertyGroup>
 
 	<ItemGroup>
