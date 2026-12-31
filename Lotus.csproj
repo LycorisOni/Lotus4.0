@@ -1,22 +1,54 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
     <PropertyGroup>
-        <TargetFramework>net9.0</TargetFramework>
+        <TargetFramework>net10.0</TargetFramework>
         <RootNamespace>LunnayalunaLotus</RootNamespace>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
         <OutputType>Library</OutputType>
-        <Version>1.7.0</Version>
+        <Version>2.0.0</Version>
         <!-- The two lines below will set the output path for the binaries -->
         <OutputPath>bin\$(Configuration)\$(ProjectName)\$(AssemblyName)\</OutputPath>
         <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+		<TarkovDir>E:\EFT_1_3_5_1\</TarkovDir>
     </PropertyGroup>
-    <ItemGroup>
-        <PackageReference Include="SPTarkov.Common" Version="4.0.2" />
-        <PackageReference Include="SPTarkov.DI" Version="4.0.2" />
-        <PackageReference Include="SPTarkov.Server.Core" Version="4.0.2" />
-        <PackageReference Include="WTT-ServerCommonLib" Version="2.0.18" />
-    </ItemGroup>
+
+	<ItemGroup>
+		<Reference Include="SPTarkov.Server.Core">
+			<HintPath>$(TarkovDir)SPT_Runtime\SPTarkov.Server.Core.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+		<Reference Include="SPTarkov.Server.Web">
+			<HintPath>$(TarkovDir)SPT_Runtime\SPTarkov.Server.Web.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+		<Reference Include="SPTarkov.DI">
+			<HintPath>$(TarkovDir)SPT_Runtime\SPTarkov.DI.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+		<Reference Include="SPTarkov.Common">
+			<HintPath>$(TarkovDir)SPT_Runtime\SPTarkov.Common.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+		<Reference Include="SPTarkov.Reflection">
+			<HintPath>$(TarkovDir)SPT_Runtime\SPTarkov.Reflection.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="Spectre.Console.Ansi">
+			<HintPath>$(TarkovDir)SPT_Runtime\Spectre.Console.Ansi.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+		<Reference Include="SemanticVersioning">
+			<HintPath>$(TarkovDir)SPT_Runtime\SemanticVersioning.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+		<Reference Include="WTT-ServerCommonLib">
+			<HintPath>E:\EFT_1_3_5_1_MO2\mods\WTT-CommonLib-v4.0.0\SPT_Runtime\user\mods\WTT-ServerCommonLib\WTT-ServerCommonLib.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+	</ItemGroup>
+	
     <ItemGroup>
         <None Include="data\**">
             <CopyToOutputDirectory>Always</CopyToOutputDirectory>
@@ -33,5 +65,9 @@
         <None Include="db\**">
             <CopyToOutputDirectory>Always</CopyToOutputDirectory>
         </None>
+    </ItemGroup>
+    <ItemGroup>
+      <Folder Include="db\CustomLootspawns\CustomSpawnpointsForced\" />
+      <Folder Include="db\CustomQuests\6747208ef022cbbfc65c41bf\QuestAssort\" />
     </ItemGroup>
 </Project>
